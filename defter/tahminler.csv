@@ -667,8 +667,8 @@
 2026-11-20,2026-11-20T15:10+03:00,BEL_U21_pro-league,Beveren U21,K. Lierse S.K. U21,?,Skor,skor 2-1,7.8,C,tutmadi
 2026-11-20,2026-11-20T15:10+03:00,BEL_U21_pro-league,RAAL La Louviere U21,Kortrijk U21,?,Mac Sonucu,MS2,43.6,B,tutmadi
 2026-11-20,2026-11-20T15:10+03:00,BEL_U21_pro-league,RAAL La Louviere U21,Kortrijk U21,?,Skor,skor 1-1,8.1,C,tuttu
-2026-11-20,2026-11-20T15:10+03:00,BEL_U21_pro-league,RFC Liege U21,Westerlo U21,?,Mac Sonucu,MS2,48.9,B,bekliyor
-2026-11-20,2026-11-20T15:10+03:00,BEL_U21_pro-league,RFC Liege U21,Westerlo U21,?,Skor,skor 1-2,8.3,C,bekliyor
+2026-11-20,2026-11-20T15:10+03:00,BEL_U21_pro-league,RFC Liege U21,Westerlo U21,?,Mac Sonucu,MS2,48.9,B,sonuc_bulunamadi
+2026-11-20,2026-11-20T15:10+03:00,BEL_U21_pro-league,RFC Liege U21,Westerlo U21,?,Skor,skor 1-2,8.3,C,sonuc_bulunamadi
 2026-11-20,2026-11-20T15:10+03:00,DEN_1_superliga,Aarhus,Lyngby,?,Mac Sonucu,MS1,52.4,B,tuttu
 2026-11-20,2026-11-20T15:10+03:00,DEN_1_superliga,Aarhus,Lyngby,?,Alt/Ust,UST_1.5,82.4,C,tuttu
 2026-11-20,2026-11-20T15:10+03:00,DEN_1_superliga,Aarhus,Lyngby,?,Skor,skor 1-1,11.1,C,tutmadi
@@ -1242,13 +1242,13 @@
 2026-11-21,2026-11-21T14:46+03:00,SCO_2_championship,Arbroath,Stenhousemuir,18:00,Korner,korner ALT_10.5,65.8,C,veri_yok
 2026-11-21,2026-11-21T14:46+03:00,SCO_2_championship,Arbroath,Stenhousemuir,18:00,Sut,sut ALT_16.5,58.2,B,veri_yok
 2026-11-21,2026-11-21T14:46+03:00,SCO_2_championship,Arbroath,Stenhousemuir,18:00,Kart,kart ALT_5.5,78.0,C,veri_yok
-2026-11-21,2026-11-21T14:46+03:00,SCO_2_championship,Dunfermline Athletic,Greenock Morton,18:00,Mac Sonucu,MS1,59.3,B,bekliyor
-2026-11-21,2026-11-21T14:46+03:00,SCO_2_championship,Dunfermline Athletic,Greenock Morton,18:00,Alt/Ust,ALT_3.5,79.6,C,bekliyor
-2026-11-21,2026-11-21T14:46+03:00,SCO_2_championship,Dunfermline Athletic,Greenock Morton,18:00,Skor,skor 1-0,15.2,C,bekliyor
-2026-11-21,2026-11-21T14:46+03:00,SCO_2_championship,Dunfermline Athletic,Greenock Morton,18:00,IY,IY_UST_0.5,69.2,C,bekliyor
-2026-11-21,2026-11-21T14:46+03:00,SCO_2_championship,Dunfermline Athletic,Greenock Morton,18:00,Korner,korner ALT_10.5,64.8,C,bekliyor
-2026-11-21,2026-11-21T14:46+03:00,SCO_2_championship,Dunfermline Athletic,Greenock Morton,18:00,Sut,sut ALT_17.5,60.1,B,bekliyor
-2026-11-21,2026-11-21T14:46+03:00,SCO_2_championship,Dunfermline Athletic,Greenock Morton,18:00,Kart,kart UST_2.5,74.7,C,bekliyor
+2026-11-21,2026-11-21T14:46+03:00,SCO_2_championship,Dunfermline Athletic,Greenock Morton,18:00,Mac Sonucu,MS1,59.3,B,sonuc_bulunamadi
+2026-11-21,2026-11-21T14:46+03:00,SCO_2_championship,Dunfermline Athletic,Greenock Morton,18:00,Alt/Ust,ALT_3.5,79.6,C,sonuc_bulunamadi
+2026-11-21,2026-11-21T14:46+03:00,SCO_2_championship,Dunfermline Athletic,Greenock Morton,18:00,Skor,skor 1-0,15.2,C,sonuc_bulunamadi
+2026-11-21,2026-11-21T14:46+03:00,SCO_2_championship,Dunfermline Athletic,Greenock Morton,18:00,IY,IY_UST_0.5,69.2,C,sonuc_bulunamadi
+2026-11-21,2026-11-21T14:46+03:00,SCO_2_championship,Dunfermline Athletic,Greenock Morton,18:00,Korner,korner ALT_10.5,64.8,C,sonuc_bulunamadi
+2026-11-21,2026-11-21T14:46+03:00,SCO_2_championship,Dunfermline Athletic,Greenock Morton,18:00,Sut,sut ALT_17.5,60.1,B,sonuc_bulunamadi
+2026-11-21,2026-11-21T14:46+03:00,SCO_2_championship,Dunfermline Athletic,Greenock Morton,18:00,Kart,kart UST_2.5,74.7,C,sonuc_bulunamadi
 2026-11-21,2026-11-21T14:46+03:00,SCO_2_championship,Queen's Park,Livingston,18:00,Mac Sonucu,MS2,53.2,B,tuttu
 2026-11-21,2026-11-21T14:46+03:00,SCO_2_championship,Queen's Park,Livingston,18:00,Alt/Ust,ALT_3.5,80.8,C,tutmadi
 2026-11-21,2026-11-21T14:46+03:00,SCO_2_championship,Queen's Park,Livingston,18:00,Skor,skor 0-1,14.6,C,tutmadi
@@ -1543,8 +1543,8 @@
 2026-11-21,2026-11-21T14:46+03:00,ENG_7_northern-premier-league,Quorn,Avro,?,Skor,skor 1-1,9.7,C,tutmadi
 2026-11-21,2026-11-21T14:46+03:00,ENG_7_northern-premier-league,Stockton,Ilkeston,?,Mac Sonucu,MS1,59.3,B,tuttu
 2026-11-21,2026-11-21T14:46+03:00,ENG_7_northern-premier-league,Stockton,Ilkeston,?,Skor,skor 1-1,9.9,C,tutmadi
-2026-11-21,2026-11-21T14:46+03:00,ENG_7_northern-premier-league,Warrington,Guiseley,?,Mac Sonucu,MS2,41.2,B,bekliyor
-2026-11-21,2026-11-21T14:46+03:00,ENG_7_northern-premier-league,Warrington,Guiseley,?,Skor,skor 1-1,11.3,C,bekliyor
+2026-11-21,2026-11-21T14:46+03:00,ENG_7_northern-premier-league,Warrington,Guiseley,?,Mac Sonucu,MS2,41.2,B,sonuc_bulunamadi
+2026-11-21,2026-11-21T14:46+03:00,ENG_7_northern-premier-league,Warrington,Guiseley,?,Skor,skor 1-1,11.3,C,sonuc_bulunamadi
 2026-11-21,2026-11-21T14:46+03:00,ENG_7_northern-premier-league,Whitby,Leek,?,Mac Sonucu,MS2,42.4,B,tutmadi
 2026-11-21,2026-11-21T14:46+03:00,ENG_7_northern-premier-league,Whitby,Leek,?,Skor,skor 1-1,10.1,C,tuttu
 2026-11-21,2026-11-21T14:46+03:00,ENG_7_northern-premier-league,Workington,Gainsborough,?,Mac Sonucu,MS1,42.5,B,tutmadi
@@ -1644,13 +1644,13 @@
 2026-11-21,2026-11-21T14:46+03:00,SCO_4_league-two,Edinburgh City,Kelty Hearts,?,Korner,korner UST_8.5,63.0,C,veri_yok
 2026-11-21,2026-11-21T14:46+03:00,SCO_4_league-two,Edinburgh City,Kelty Hearts,?,Sut,sut UST_18.5,59.9,B,veri_yok
 2026-11-21,2026-11-21T14:46+03:00,SCO_4_league-two,Edinburgh City,Kelty Hearts,?,Kart,kart ALT_5.5,71.7,C,veri_yok
-2026-11-21,2026-11-21T14:46+03:00,SCO_4_league-two,Spartans,Dumbarton,?,Mac Sonucu,MS1,53.6,B,bekliyor
-2026-11-21,2026-11-21T14:46+03:00,SCO_4_league-two,Spartans,Dumbarton,?,Alt/Ust,UST_1.5,86.2,C,bekliyor
-2026-11-21,2026-11-21T14:46+03:00,SCO_4_league-two,Spartans,Dumbarton,?,Skor,skor 1-1,9.9,C,bekliyor
-2026-11-21,2026-11-21T14:46+03:00,SCO_4_league-two,Spartans,Dumbarton,?,IY,IY_UST_0.5,76.8,C,bekliyor
-2026-11-21,2026-11-21T14:46+03:00,SCO_4_league-two,Spartans,Dumbarton,?,Korner,korner ALT_10.5,62.8,C,bekliyor
-2026-11-21,2026-11-21T14:46+03:00,SCO_4_league-two,Spartans,Dumbarton,?,Sut,sut ALT_21.5,62.6,B,bekliyor
-2026-11-21,2026-11-21T14:46+03:00,SCO_4_league-two,Spartans,Dumbarton,?,Kart,kart ALT_5.5,68.5,C,bekliyor
+2026-11-21,2026-11-21T14:46+03:00,SCO_4_league-two,Spartans,Dumbarton,?,Mac Sonucu,MS1,53.6,B,sonuc_bulunamadi
+2026-11-21,2026-11-21T14:46+03:00,SCO_4_league-two,Spartans,Dumbarton,?,Alt/Ust,UST_1.5,86.2,C,sonuc_bulunamadi
+2026-11-21,2026-11-21T14:46+03:00,SCO_4_league-two,Spartans,Dumbarton,?,Skor,skor 1-1,9.9,C,sonuc_bulunamadi
+2026-11-21,2026-11-21T14:46+03:00,SCO_4_league-two,Spartans,Dumbarton,?,IY,IY_UST_0.5,76.8,C,sonuc_bulunamadi
+2026-11-21,2026-11-21T14:46+03:00,SCO_4_league-two,Spartans,Dumbarton,?,Korner,korner ALT_10.5,62.8,C,sonuc_bulunamadi
+2026-11-21,2026-11-21T14:46+03:00,SCO_4_league-two,Spartans,Dumbarton,?,Sut,sut ALT_21.5,62.6,B,sonuc_bulunamadi
+2026-11-21,2026-11-21T14:46+03:00,SCO_4_league-two,Spartans,Dumbarton,?,Kart,kart ALT_5.5,68.5,C,sonuc_bulunamadi
 2026-11-21,2026-11-21T14:46+03:00,SUI_1_super-league,Lugano,Grasshoppers,?,Mac Sonucu,MS1,70.3,B,tuttu
 2026-11-21,2026-11-21T14:46+03:00,SUI_1_super-league,Lugano,Grasshoppers,?,Alt/Ust,UST_1.5,89.2,C,tuttu
 2026-11-21,2026-11-21T14:46+03:00,SUI_1_super-league,Lugano,Grasshoppers,?,Skor,skor 2-1,9.1,C,tuttu
@@ -4054,71 +4054,273 @@
 2026-11-29,2026-11-29T15:34+03:00,POR_1_primeira-liga,FC Porto,Sporting CP,23:30,Skor,skor 1-1,13.2,C,tutmadi
 2026-11-29,2026-11-29T15:34+03:00,POR_1_primeira-liga,FC Porto,Sporting CP,23:30,Sut,sut ALT_26.5,60.8,C,tuttu
 2026-11-29,2026-11-29T15:34+03:00,POR_1_primeira-liga,FC Porto,Sporting CP,23:30,IY/MS Korner,iy_korner ALT_5.5,70.2,C,tuttu
-2026-11-30,2026-11-30T17:26+03:00,TUR_1_super-lig,Göztepe,Trabzonspor,19:00,Mac Sonucu,MS2,46.0,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,TUR_1_super-lig,Göztepe,Trabzonspor,19:00,Skor,skor 1-1,11.6,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,TUR_1_super-lig,Göztepe,Trabzonspor,19:00,Sut,sut ALT_29.5,59.7,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,TUR_1_super-lig,Göztepe,Trabzonspor,19:00,IY/MS Korner,iy_korner ALT_5.5,74.1,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,UKR_1_premier-league,Shakhtar Donetsk,Bukovyna,19:00,Mac Sonucu,MS1,57.4,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,UKR_1_premier-league,Shakhtar Donetsk,Bukovyna,19:00,Alt/Ust,ALT_3.5,78.8,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,UKR_1_premier-league,Shakhtar Donetsk,Bukovyna,19:00,Skor,skor 1-0,14.4,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,UKR_1_premier-league,Shakhtar Donetsk,Bukovyna,19:00,IY,IY_UST_0.5,64.7,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,POL_2_division-1,Legnica,Polonia Bytom,19:15,Mac Sonucu,MS1,47.0,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,POL_2_division-1,Legnica,Polonia Bytom,19:15,Skor,skor 1-1,13.0,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,RUS_1_premier-liga,Fakel Voronezh,Spartak Moscow,19:30,Mac Sonucu,MS2,55.3,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,RUS_1_premier-liga,Fakel Voronezh,Spartak Moscow,19:30,Alt/Ust,ALT_3.5,75.1,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,RUS_1_premier-liga,Fakel Voronezh,Spartak Moscow,19:30,Skor,skor 1-1,12.4,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,RUS_1_premier-liga,Fakel Voronezh,Spartak Moscow,19:30,IY,IY_UST_0.5,67.2,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,CYP_1_first-division,Nea Salamis,Omonia,20:00,Mac Sonucu,MS2,47.5,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,CYP_1_first-division,Nea Salamis,Omonia,20:00,Skor,skor 1-1,12.1,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ITA_1_serie-a,Lecce,Atalanta,20:30,Mac Sonucu,MS2,42.2,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ITA_1_serie-a,Lecce,Atalanta,20:30,Skor,skor 1-1,11.5,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ITA_1_serie-a,Lecce,Atalanta,20:30,Sut,sut ALT_29.5,57.1,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ITA_1_serie-a,Lecce,Atalanta,20:30,IY/MS Korner,iy_korner ALT_5.5,70.8,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,DEN_1_superliga,Odense,Nordsjaelland,21:00,Mac Sonucu,MS2,45.3,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,DEN_1_superliga,Odense,Nordsjaelland,21:00,Alt/Ust,UST_1.5,82.3,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,DEN_1_superliga,Odense,Nordsjaelland,21:00,Skor,skor 1-1,11.6,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,DEN_1_superliga,Odense,Nordsjaelland,21:00,IY,IY_UST_0.5,74.2,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,NOR_1_eliteserien,Lillestrom,HamKam,21:00,Mac Sonucu,MS1,52.4,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,NOR_1_eliteserien,Lillestrom,HamKam,21:00,Skor,skor 2-1,8.7,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,POL_1_ekstraklasa,Korona Kielce,Cracovia,21:00,Mac Sonucu,MS1,43.0,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,POL_1_ekstraklasa,Korona Kielce,Cracovia,21:00,Skor,skor 1-1,12.3,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,POR_2_liga-portugal-2,Academica,Torreense,21:00,Mac Sonucu,MS1,39.7,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,POR_2_liga-portugal-2,Academica,Torreense,21:00,Skor,skor 1-1,13.8,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ROU_1_liga-1,Univ. Craiova,Dinamo Bucuresti,21:00,Mac Sonucu,MS1,56.2,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ROU_1_liga-1,Univ. Craiova,Dinamo Bucuresti,21:00,Skor,skor 1-1,11.8,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,TUR_1_super-lig,Besiktas,Galatasaray,21:00,Mac Sonucu,MS1,49.5,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,TUR_1_super-lig,Besiktas,Galatasaray,21:00,Skor,skor 1-1,11.2,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,TUR_1_super-lig,Besiktas,Galatasaray,21:00,Sut,sut ALT_28.5,58.7,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,TUR_1_super-lig,Besiktas,Galatasaray,21:00,IY/MS Korner,iy_korner ALT_5.5,70.9,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ENG_U21_premier-league-2,Bournemouth U21,Reading U21,22:00,Mac Sonucu,MS1,44.1,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ENG_U21_premier-league-2,Bournemouth U21,Reading U21,22:00,Skor,skor 1-1,7.9,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ENG_U21_premier-league-2,Newcastle Utd U21,Brentford U21,22:00,Mac Sonucu,MS2,43.3,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ENG_U21_premier-league-2,Newcastle Utd U21,Brentford U21,22:00,Skor,skor 1-2,7.4,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ESP_2_segunda-division,Real Oviedo,RC Celta Fortuna,22:30,Mac Sonucu,MS1,51.1,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ESP_2_segunda-division,Real Oviedo,RC Celta Fortuna,22:30,Alt/Ust,UST_1.5,75.9,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ESP_2_segunda-division,Real Oviedo,RC Celta Fortuna,22:30,Skor,skor 1-1,12.5,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ESP_2_segunda-division,Real Oviedo,RC Celta Fortuna,22:30,IY,IY_UST_0.5,69.4,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ITA_2_serie-b,Catanzaro,US Avellino,22:30,Mac Sonucu,MS2,43.8,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ITA_2_serie-b,Catanzaro,US Avellino,22:30,Skor,skor 1-1,13.0,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ITA_1_serie-a,Cagliari,Milan,22:45,Mac Sonucu,MS2,46.8,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ITA_1_serie-a,Cagliari,Milan,22:45,Skor,skor 1-1,12.2,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ITA_1_serie-a,Cagliari,Milan,22:45,Sut,sut ALT_29.5,59.4,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ITA_1_serie-a,Cagliari,Milan,22:45,IY/MS Korner,iy_korner ALT_5.5,73.9,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ESP_1_la-liga,RCD Espanyol de Barcelona,Getafe CF,23:00,Mac Sonucu,MS1,59.5,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ESP_1_la-liga,RCD Espanyol de Barcelona,Getafe CF,23:00,Alt/Ust,UST_1.5,76.5,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ESP_1_la-liga,RCD Espanyol de Barcelona,Getafe CF,23:00,Skor,skor 1-1,11.5,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ESP_1_la-liga,RCD Espanyol de Barcelona,Getafe CF,23:00,IY,IY_UST_0.5,69.2,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ESP_1_la-liga,RCD Espanyol de Barcelona,Getafe CF,23:00,Korner,korner ALT_10.5,64.5,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ESP_1_la-liga,RCD Espanyol de Barcelona,Getafe CF,23:00,Sut,sut ALT_27.5,57.9,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ESP_1_la-liga,RCD Espanyol de Barcelona,Getafe CF,23:00,Kart,kart ALT_6.5,75.2,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,ESP_1_la-liga,RCD Espanyol de Barcelona,Getafe CF,23:00,IY/MS Korner,iy_korner ALT_5.5,73.2,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,MAR_1_botola-pro,IR Tanger,Hassania Agadir,23:00,Mac Sonucu,MS2,38.4,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,MAR_1_botola-pro,IR Tanger,Hassania Agadir,23:00,Skor,skor 1-1,14.1,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,POR_1_primeira-liga,Casa Pia AC,SC Braga,23:15,Mac Sonucu,MS2,59.8,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,POR_1_primeira-liga,Casa Pia AC,SC Braga,23:15,Skor,skor 0-1,12.7,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,POR_1_primeira-liga,Casa Pia AC,SC Braga,23:15,Sut,sut ALT_25.5,57.9,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,POR_1_primeira-liga,Casa Pia AC,SC Braga,23:15,IY/MS Korner,iy_korner ALT_5.5,76.4,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,POR_1_primeira-liga,SL Benfica,FC Famalicão,23:15,Mac Sonucu,MS1,45.4,B,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,POR_1_primeira-liga,SL Benfica,FC Famalicão,23:15,Skor,skor 1-1,12.9,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,POR_1_primeira-liga,SL Benfica,FC Famalicão,23:15,Sut,sut UST_23.5,58.8,C,bekliyor
-2026-11-30,2026-11-30T17:26+03:00,POR_1_primeira-liga,SL Benfica,FC Famalicão,23:15,IY/MS Korner,iy_korner ALT_5.5,67.1,C,bekliyor
+2026-11-30,2026-11-30T17:26+03:00,TUR_1_super-lig,Göztepe,Trabzonspor,19:00,Mac Sonucu,MS2,46.0,B,tuttu
+2026-11-30,2026-11-30T17:26+03:00,TUR_1_super-lig,Göztepe,Trabzonspor,19:00,Skor,skor 1-1,11.6,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,TUR_1_super-lig,Göztepe,Trabzonspor,19:00,Sut,sut ALT_29.5,59.7,C,tuttu
+2026-11-30,2026-11-30T17:26+03:00,TUR_1_super-lig,Göztepe,Trabzonspor,19:00,IY/MS Korner,iy_korner ALT_5.5,74.1,C,veri_yok
+2026-11-30,2026-11-30T17:26+03:00,UKR_1_premier-league,Shakhtar Donetsk,Bukovyna,19:00,Mac Sonucu,MS1,57.4,B,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,UKR_1_premier-league,Shakhtar Donetsk,Bukovyna,19:00,Alt/Ust,ALT_3.5,78.8,C,tuttu
+2026-11-30,2026-11-30T17:26+03:00,UKR_1_premier-league,Shakhtar Donetsk,Bukovyna,19:00,Skor,skor 1-0,14.4,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,UKR_1_premier-league,Shakhtar Donetsk,Bukovyna,19:00,IY,IY_UST_0.5,64.7,C,veri_yok
+2026-11-30,2026-11-30T17:26+03:00,POL_2_division-1,Legnica,Polonia Bytom,19:15,Mac Sonucu,MS1,47.0,B,tuttu
+2026-11-30,2026-11-30T17:26+03:00,POL_2_division-1,Legnica,Polonia Bytom,19:15,Skor,skor 1-1,13.0,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,RUS_1_premier-liga,Fakel Voronezh,Spartak Moscow,19:30,Mac Sonucu,MS2,55.3,B,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,RUS_1_premier-liga,Fakel Voronezh,Spartak Moscow,19:30,Alt/Ust,ALT_3.5,75.1,C,tuttu
+2026-11-30,2026-11-30T17:26+03:00,RUS_1_premier-liga,Fakel Voronezh,Spartak Moscow,19:30,Skor,skor 1-1,12.4,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,RUS_1_premier-liga,Fakel Voronezh,Spartak Moscow,19:30,IY,IY_UST_0.5,67.2,C,veri_yok
+2026-11-30,2026-11-30T17:26+03:00,CYP_1_first-division,Nea Salamis,Omonia,20:00,Mac Sonucu,MS2,47.5,B,tuttu
+2026-11-30,2026-11-30T17:26+03:00,CYP_1_first-division,Nea Salamis,Omonia,20:00,Skor,skor 1-1,12.1,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,ITA_1_serie-a,Lecce,Atalanta,20:30,Mac Sonucu,MS2,42.2,B,tuttu
+2026-11-30,2026-11-30T17:26+03:00,ITA_1_serie-a,Lecce,Atalanta,20:30,Skor,skor 1-1,11.5,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,ITA_1_serie-a,Lecce,Atalanta,20:30,Sut,sut ALT_29.5,57.1,C,tuttu
+2026-11-30,2026-11-30T17:26+03:00,ITA_1_serie-a,Lecce,Atalanta,20:30,IY/MS Korner,iy_korner ALT_5.5,70.8,C,veri_yok
+2026-11-30,2026-11-30T17:26+03:00,DEN_1_superliga,Odense,Nordsjaelland,21:00,Mac Sonucu,MS2,45.3,B,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,DEN_1_superliga,Odense,Nordsjaelland,21:00,Alt/Ust,UST_1.5,82.3,C,tuttu
+2026-11-30,2026-11-30T17:26+03:00,DEN_1_superliga,Odense,Nordsjaelland,21:00,Skor,skor 1-1,11.6,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,DEN_1_superliga,Odense,Nordsjaelland,21:00,IY,IY_UST_0.5,74.2,C,veri_yok
+2026-11-30,2026-11-30T17:26+03:00,NOR_1_eliteserien,Lillestrom,HamKam,21:00,Mac Sonucu,MS1,52.4,B,tuttu
+2026-11-30,2026-11-30T17:26+03:00,NOR_1_eliteserien,Lillestrom,HamKam,21:00,Skor,skor 2-1,8.7,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,POL_1_ekstraklasa,Korona Kielce,Cracovia,21:00,Mac Sonucu,MS1,43.0,B,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,POL_1_ekstraklasa,Korona Kielce,Cracovia,21:00,Skor,skor 1-1,12.3,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,POR_2_liga-portugal-2,Academica,Torreense,21:00,Mac Sonucu,MS1,39.7,B,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,POR_2_liga-portugal-2,Academica,Torreense,21:00,Skor,skor 1-1,13.8,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,ROU_1_liga-1,Univ. Craiova,Dinamo Bucuresti,21:00,Mac Sonucu,MS1,56.2,B,tuttu
+2026-11-30,2026-11-30T17:26+03:00,ROU_1_liga-1,Univ. Craiova,Dinamo Bucuresti,21:00,Skor,skor 1-1,11.8,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,TUR_1_super-lig,Besiktas,Galatasaray,21:00,Mac Sonucu,MS1,49.5,B,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,TUR_1_super-lig,Besiktas,Galatasaray,21:00,Skor,skor 1-1,11.2,C,tuttu
+2026-11-30,2026-11-30T17:26+03:00,TUR_1_super-lig,Besiktas,Galatasaray,21:00,Sut,sut ALT_28.5,58.7,C,tuttu
+2026-11-30,2026-11-30T17:26+03:00,TUR_1_super-lig,Besiktas,Galatasaray,21:00,IY/MS Korner,iy_korner ALT_5.5,70.9,C,veri_yok
+2026-11-30,2026-11-30T17:26+03:00,ENG_U21_premier-league-2,Bournemouth U21,Reading U21,22:00,Mac Sonucu,MS1,44.1,B,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,ENG_U21_premier-league-2,Bournemouth U21,Reading U21,22:00,Skor,skor 1-1,7.9,C,tuttu
+2026-11-30,2026-11-30T17:26+03:00,ENG_U21_premier-league-2,Newcastle Utd U21,Brentford U21,22:00,Mac Sonucu,MS2,43.3,B,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,ENG_U21_premier-league-2,Newcastle Utd U21,Brentford U21,22:00,Skor,skor 1-2,7.4,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,ESP_2_segunda-division,Real Oviedo,RC Celta Fortuna,22:30,Mac Sonucu,MS1,51.1,B,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,ESP_2_segunda-division,Real Oviedo,RC Celta Fortuna,22:30,Alt/Ust,UST_1.5,75.9,C,tuttu
+2026-11-30,2026-11-30T17:26+03:00,ESP_2_segunda-division,Real Oviedo,RC Celta Fortuna,22:30,Skor,skor 1-1,12.5,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,ESP_2_segunda-division,Real Oviedo,RC Celta Fortuna,22:30,IY,IY_UST_0.5,69.4,C,veri_yok
+2026-11-30,2026-11-30T17:26+03:00,ITA_2_serie-b,Catanzaro,US Avellino,22:30,Mac Sonucu,MS2,43.8,B,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,ITA_2_serie-b,Catanzaro,US Avellino,22:30,Skor,skor 1-1,13.0,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,ITA_1_serie-a,Cagliari,Milan,22:45,Mac Sonucu,MS2,46.8,B,tuttu
+2026-11-30,2026-11-30T17:26+03:00,ITA_1_serie-a,Cagliari,Milan,22:45,Skor,skor 1-1,12.2,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,ITA_1_serie-a,Cagliari,Milan,22:45,Sut,sut ALT_29.5,59.4,C,tuttu
+2026-11-30,2026-11-30T17:26+03:00,ITA_1_serie-a,Cagliari,Milan,22:45,IY/MS Korner,iy_korner ALT_5.5,73.9,C,veri_yok
+2026-11-30,2026-11-30T17:26+03:00,ESP_1_la-liga,RCD Espanyol de Barcelona,Getafe CF,23:00,Mac Sonucu,MS1,59.5,B,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,ESP_1_la-liga,RCD Espanyol de Barcelona,Getafe CF,23:00,Alt/Ust,UST_1.5,76.5,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,ESP_1_la-liga,RCD Espanyol de Barcelona,Getafe CF,23:00,Skor,skor 1-1,11.5,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,ESP_1_la-liga,RCD Espanyol de Barcelona,Getafe CF,23:00,IY,IY_UST_0.5,69.2,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,ESP_1_la-liga,RCD Espanyol de Barcelona,Getafe CF,23:00,Korner,korner ALT_10.5,64.5,C,tuttu
+2026-11-30,2026-11-30T17:26+03:00,ESP_1_la-liga,RCD Espanyol de Barcelona,Getafe CF,23:00,Sut,sut ALT_27.5,57.9,B,tuttu
+2026-11-30,2026-11-30T17:26+03:00,ESP_1_la-liga,RCD Espanyol de Barcelona,Getafe CF,23:00,Kart,kart ALT_6.5,75.2,C,tuttu
+2026-11-30,2026-11-30T17:26+03:00,ESP_1_la-liga,RCD Espanyol de Barcelona,Getafe CF,23:00,IY/MS Korner,iy_korner ALT_5.5,73.2,B,veri_yok
+2026-11-30,2026-11-30T17:26+03:00,MAR_1_botola-pro,IR Tanger,Hassania Agadir,23:00,Mac Sonucu,MS2,38.4,B,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,MAR_1_botola-pro,IR Tanger,Hassania Agadir,23:00,Skor,skor 1-1,14.1,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,POR_1_primeira-liga,Casa Pia AC,SC Braga,23:15,Mac Sonucu,MS2,59.8,B,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,POR_1_primeira-liga,Casa Pia AC,SC Braga,23:15,Skor,skor 0-1,12.7,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,POR_1_primeira-liga,Casa Pia AC,SC Braga,23:15,Sut,sut ALT_25.5,57.9,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,POR_1_primeira-liga,Casa Pia AC,SC Braga,23:15,IY/MS Korner,iy_korner ALT_5.5,76.4,C,veri_yok
+2026-11-30,2026-11-30T17:26+03:00,POR_1_primeira-liga,SL Benfica,FC Famalicão,23:15,Mac Sonucu,MS1,45.4,B,tuttu
+2026-11-30,2026-11-30T17:26+03:00,POR_1_primeira-liga,SL Benfica,FC Famalicão,23:15,Skor,skor 1-1,12.9,C,tutmadi
+2026-11-30,2026-11-30T17:26+03:00,POR_1_primeira-liga,SL Benfica,FC Famalicão,23:15,Sut,sut UST_23.5,58.8,C,tuttu
+2026-11-30,2026-11-30T17:26+03:00,POR_1_primeira-liga,SL Benfica,FC Famalicão,23:15,IY/MS Korner,iy_korner ALT_5.5,67.1,C,veri_yok
+2026-12-02,2026-12-02T00:56+03:00,ARG_2_primera-nacional,Colón (Santa Fe),Tristán Suárez,02:00,Mac Sonucu,MS1,44.7,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ARG_2_primera-nacional,Colón (Santa Fe),Tristán Suárez,02:00,Alt/Ust,ALT_3.5,90.0,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ARG_2_primera-nacional,Colón (Santa Fe),Tristán Suárez,02:00,Skor,skor 0-0,18.4,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ARG_2_primera-nacional,Colón (Santa Fe),Tristán Suárez,02:00,IY,IY_UST_0.5,53.9,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ARG_2_primera-nacional,Deportivo Madryn,Atlanta,02:00,Mac Sonucu,MS1,49.5,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ARG_2_primera-nacional,Deportivo Madryn,Atlanta,02:00,Alt/Ust,ALT_3.5,83.1,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ARG_2_primera-nacional,Deportivo Madryn,Atlanta,02:00,Skor,skor 1-0,15.0,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ARG_2_primera-nacional,Deportivo Madryn,Atlanta,02:00,IY,IY_UST_0.5,61.2,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,COL_1_primera-a,Once Caldas,Independiente Medellín,02:20,Mac Sonucu,MS1,39.8,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,COL_1_primera-a,Once Caldas,Independiente Medellín,02:20,Alt/Ust,ALT_3.5,74.2,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,COL_1_primera-a,Once Caldas,Independiente Medellín,02:20,Skor,skor 1-1,13.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,COL_1_primera-a,Once Caldas,Independiente Medellín,02:20,IY,IY_UST_0.5,67.7,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,COL_1_primera-a,América de Cali,Millonarios,04:30,Mac Sonucu,MS1,56.4,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,COL_1_primera-a,América de Cali,Millonarios,04:30,Alt/Ust,ALT_3.5,76.2,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,COL_1_primera-a,América de Cali,Millonarios,04:30,Skor,skor 1-0,13.0,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,COL_1_primera-a,América de Cali,Millonarios,04:30,IY,IY_UST_0.5,66.5,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,MKD_1_1-mfl,Shkendija,Arsimi,14:00,Mac Sonucu,MS1,72.7,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,MKD_1_1-mfl,Shkendija,Arsimi,14:00,Alt/Ust,UST_1.5,77.8,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,MKD_1_1-mfl,Shkendija,Arsimi,14:00,Skor,skor 2-0,14.4,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,MKD_1_1-mfl,Shkendija,Arsimi,14:00,IY,IY_UST_0.5,71.2,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,MKD_1_1-mfl,Struga,Tikves,14:00,Mac Sonucu,MS1,53.8,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,MKD_1_1-mfl,Struga,Tikves,14:00,Alt/Ust,ALT_3.5,76.0,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,MKD_1_1-mfl,Struga,Tikves,14:00,Skor,skor 1-1,12.7,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,MKD_1_1-mfl,Struga,Tikves,14:00,IY,IY_UST_0.5,66.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,POL_3_division-2,Legia II,Sandecja Nowy S.,14:00,Mac Sonucu,MS1,43.0,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,POL_3_division-2,Legia II,Sandecja Nowy S.,14:00,Skor,skor 1-1,12.3,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,UKR_1_premier-league,Dyn. Kyiv,Livyi Bereg,14:00,Mac Sonucu,MS1,48.9,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,UKR_1_premier-league,Dyn. Kyiv,Livyi Bereg,14:00,Alt/Ust,ALT_3.5,80.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,UKR_1_premier-league,Dyn. Kyiv,Livyi Bereg,14:00,Skor,skor 1-0,13.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,UKR_1_premier-league,Dyn. Kyiv,Livyi Bereg,14:00,IY,IY_UST_0.5,63.2,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,MKD_1_1-mfl,Vardar,Bashkimi,15:00,Mac Sonucu,MS1,64.4,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,MKD_1_1-mfl,Vardar,Bashkimi,15:00,Alt/Ust,UST_1.5,75.1,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,MKD_1_1-mfl,Vardar,Bashkimi,15:00,Skor,skor 2-0,12.9,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,MKD_1_1-mfl,Vardar,Bashkimi,15:00,IY,IY_UST_0.5,69.0,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,CYP_1_first-division,Karmiotissa,APOEL,19:00,Mac Sonucu,MS2,55.9,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,CYP_1_first-division,Karmiotissa,APOEL,19:00,Alt/Ust,UST_1.5,78.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,CYP_1_first-division,Karmiotissa,APOEL,19:00,Skor,skor 1-1,11.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,CYP_1_first-division,Karmiotissa,APOEL,19:00,IY,IY_UST_0.5,71.5,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,CYP_1_first-division,Apollon,Omonia Aradippou,20:00,Mac Sonucu,MS1,55.3,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,CYP_1_first-division,Apollon,Omonia Aradippou,20:00,Skor,skor 1-1,11.7,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,CYP_1_first-division,Ol. Nicosia,Anorthosis,20:00,Mac Sonucu,MS1,48.3,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,CYP_1_first-division,Ol. Nicosia,Anorthosis,20:00,Alt/Ust,UST_1.5,78.2,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,CYP_1_first-division,Ol. Nicosia,Anorthosis,20:00,Skor,skor 1-1,12.4,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,CYP_1_first-division,Ol. Nicosia,Anorthosis,20:00,IY,IY_UST_0.5,71.1,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,CZE_1_chance-liga,Liberec,Ostrava,20:00,Mac Sonucu,MS1,58.7,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,CZE_1_chance-liga,Liberec,Ostrava,20:00,Skor,skor 1-1,11.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_CUP_copa-del-rey,Ceuta,Cádiz,20:30,Mac Sonucu,MS2,46.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_CUP_copa-del-rey,Ceuta,Cádiz,20:30,Alt/Ust,UST_1.5,77.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_CUP_copa-del-rey,Ceuta,Cádiz,20:30,Skor,skor 1-1,12.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_CUP_copa-del-rey,Ceuta,Cádiz,20:30,IY,IY_UST_0.5,70.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_1_la-liga,Real Sociedad,Real Madrid,21:00,Mac Sonucu,MS2,51.4,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_1_la-liga,Real Sociedad,Real Madrid,21:00,Alt/Ust,UST_1.5,81.3,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_1_la-liga,Real Sociedad,Real Madrid,21:00,Skor,skor 1-1,11.5,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_1_la-liga,Real Sociedad,Real Madrid,21:00,IY,IY_UST_0.5,72.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_1_la-liga,Real Sociedad,Real Madrid,21:00,Korner,korner UST_8.5,62.0,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_1_la-liga,Real Sociedad,Real Madrid,21:00,Sut,sut ALT_28.5,57.7,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_1_la-liga,Real Sociedad,Real Madrid,21:00,Kart,kart UST_3.5,72.2,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,POR_2_liga-portugal-2,Benfica B,AFS,21:00,Mac Sonucu,MS1,43.3,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,POR_2_liga-portugal-2,Benfica B,AFS,21:00,Skor,skor 1-1,13.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ISR_1_premier-league,Maccabi Haifa,Beitar Jerusalem,21:30,Mac Sonucu,MS2,48.1,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ISR_1_premier-league,Maccabi Haifa,Beitar Jerusalem,21:30,Skor,skor 1-1,11.8,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SUI_CUP_swiss-cup,St. Gallen,Lugano,21:30,Mac Sonucu,MS2,45.5,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SUI_CUP_swiss-cup,St. Gallen,Lugano,21:30,Alt/Ust,UST_1.5,89.0,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SUI_CUP_swiss-cup,St. Gallen,Lugano,21:30,Skor,skor 1-1,9.1,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SUI_CUP_swiss-cup,St. Gallen,Lugano,21:30,IY,IY_UST_0.5,80.0,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,BOL_1_division-profesional,Always Ready,Blooming,22:00,Mac Sonucu,MS1,72.7,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,BOL_1_division-profesional,Always Ready,Blooming,22:00,Alt/Ust,UST_1.5,82.1,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,BOL_1_division-profesional,Always Ready,Blooming,22:00,Skor,skor 2-0,12.5,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,BOL_1_division-profesional,Always Ready,Blooming,22:00,IY,IY_UST_0.5,74.5,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_CUP_copa-del-rey,Almería,Granada,22:00,Mac Sonucu,MS1,51.8,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_CUP_copa-del-rey,Almería,Granada,22:00,Alt/Ust,UST_1.5,76.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_CUP_copa-del-rey,Almería,Granada,22:00,Skor,skor 1-1,12.4,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_CUP_copa-del-rey,Almería,Granada,22:00,IY,IY_UST_0.5,69.9,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_CUP_copa-del-rey,CD Sabadell,Sporting Gijón,22:00,Mac Sonucu,MS1,46.5,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_CUP_copa-del-rey,CD Sabadell,Sporting Gijón,22:00,Alt/Ust,ALT_3.5,75.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_CUP_copa-del-rey,CD Sabadell,Sporting Gijón,22:00,Skor,skor 1-1,13.4,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_CUP_copa-del-rey,CD Sabadell,Sporting Gijón,22:00,IY,IY_UST_0.5,66.8,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_CUP_copa-del-rey,Eldense,Tenerife,22:00,Mac Sonucu,MS1,51.1,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_CUP_copa-del-rey,Eldense,Tenerife,22:00,Alt/Ust,UST_1.5,77.7,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_CUP_copa-del-rey,Eldense,Tenerife,22:00,Skor,skor 1-1,12.2,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_CUP_copa-del-rey,Eldense,Tenerife,22:00,IY,IY_UST_0.5,70.7,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Chelsea,Crystal Palace,22:30,Mac Sonucu,MS1,57.2,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Chelsea,Crystal Palace,22:30,Alt/Ust,UST_1.5,81.9,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Chelsea,Crystal Palace,22:30,Skor,skor 1-1,10.8,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Chelsea,Crystal Palace,22:30,IY,IY_UST_0.5,74.0,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Chelsea,Crystal Palace,22:30,Korner,korner UST_8.5,62.4,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Chelsea,Crystal Palace,22:30,Sut,sut ALT_28.5,58.5,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Chelsea,Crystal Palace,22:30,Kart,kart ALT_5.5,73.0,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Hull,Nott'm Forest,22:30,Mac Sonucu,MS1,53.2,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Hull,Nott'm Forest,22:30,Alt/Ust,UST_1.5,76.5,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Hull,Nott'm Forest,22:30,Skor,skor 1-1,12.2,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Hull,Nott'm Forest,22:30,IY,IY_UST_0.5,67.5,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Hull,Nott'm Forest,22:30,Korner,korner ALT_10.5,66.1,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Hull,Nott'm Forest,22:30,Sut,sut ALT_28.5,60.1,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Hull,Nott'm Forest,22:30,Kart,kart ALT_5.5,74.3,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Liverpool,Sunderland,22:30,Mac Sonucu,MS1,57.1,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Liverpool,Sunderland,22:30,Alt/Ust,UST_1.5,77.0,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Liverpool,Sunderland,22:30,Skor,skor 1-1,11.7,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Liverpool,Sunderland,22:30,IY,IY_UST_0.5,69.5,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Liverpool,Sunderland,22:30,Korner,korner ALT_10.5,63.4,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Liverpool,Sunderland,22:30,Sut,sut ALT_28.5,57.5,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Liverpool,Sunderland,22:30,Kart,kart ALT_5.5,72.2,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Man City,Leeds,22:30,Mac Sonucu,MS1,41.8,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Man City,Leeds,22:30,Alt/Ust,UST_1.5,77.3,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Man City,Leeds,22:30,Skor,skor 1-1,12.9,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Man City,Leeds,22:30,IY,IY_UST_0.5,69.2,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Man City,Leeds,22:30,Korner,korner ALT_10.5,65.8,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Man City,Leeds,22:30,Sut,sut ALT_28.5,61.9,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Man City,Leeds,22:30,Kart,kart ALT_5.5,75.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SUI_CUP_swiss-cup,Young Boys,Basel,22:30,Mac Sonucu,MS1,51.4,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SUI_CUP_swiss-cup,Young Boys,Basel,22:30,Alt/Ust,UST_1.5,90.7,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SUI_CUP_swiss-cup,Young Boys,Basel,22:30,Skor,skor 2-1,8.5,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SUI_CUP_swiss-cup,Young Boys,Basel,22:30,IY,IY_UST_0.5,81.7,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,GER_CUP_dfb-pokal,Eintracht Frankfurt,Borussia Dortmund,22:45,Mac Sonucu,MS1,39.3,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,GER_CUP_dfb-pokal,Eintracht Frankfurt,Borussia Dortmund,22:45,Skor,skor 1-1,11.0,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,GER_CUP_dfb-pokal,Eintracht Frankfurt,Borussia Dortmund,22:45,Sut,sut ALT_31.5,57.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Dundee,Celtic,22:45,Mac Sonucu,MS2,55.4,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Dundee,Celtic,22:45,Alt/Ust,UST_1.5,83.3,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Dundee,Celtic,22:45,Skor,skor 1-1,10.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Dundee,Celtic,22:45,IY,IY_UST_0.5,79.1,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Dundee,Celtic,22:45,Korner,korner ALT_12.5,64.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Dundee,Celtic,22:45,Sut,sut UST_28.5,56.9,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Dundee,Celtic,22:45,Kart,kart UST_2.5,71.0,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Falkirk,Motherwell,22:45,Mac Sonucu,MS1,45.6,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Falkirk,Motherwell,22:45,Alt/Ust,UST_1.5,81.8,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Falkirk,Motherwell,22:45,Skor,skor 1-1,11.7,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Falkirk,Motherwell,22:45,IY,IY_UST_0.5,80.0,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Falkirk,Motherwell,22:45,Korner,korner ALT_12.5,62.4,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Falkirk,Motherwell,22:45,Sut,sut ALT_30.5,58.3,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Falkirk,Motherwell,22:45,Kart,kart ALT_4.5,68.9,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Heart of Midlothian,Aberdeen,22:45,Mac Sonucu,MS1,52.6,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Heart of Midlothian,Aberdeen,22:45,Alt/Ust,UST_1.5,85.5,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Heart of Midlothian,Aberdeen,22:45,Skor,skor 1-1,10.2,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Heart of Midlothian,Aberdeen,22:45,IY,IY_UST_0.5,80.0,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Heart of Midlothian,Aberdeen,22:45,Korner,korner ALT_12.5,66.0,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Heart of Midlothian,Aberdeen,22:45,Sut,sut ALT_30.5,61.0,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Heart of Midlothian,Aberdeen,22:45,Kart,kart ALT_5.5,75.7,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Kilmarnock,Hibernian,22:45,Mac Sonucu,MS2,49.3,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Kilmarnock,Hibernian,22:45,Alt/Ust,UST_1.5,83.1,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Kilmarnock,Hibernian,22:45,Skor,skor 1-1,11.1,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Kilmarnock,Hibernian,22:45,IY,IY_UST_0.5,79.3,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Kilmarnock,Hibernian,22:45,Korner,korner ALT_12.5,67.2,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Kilmarnock,Hibernian,22:45,Sut,sut ALT_30.5,59.9,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Kilmarnock,Hibernian,22:45,Kart,kart UST_2.5,71.2,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Rangers,Dundee United,22:45,Mac Sonucu,MS1,48.5,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Rangers,Dundee United,22:45,Alt/Ust,UST_1.5,82.5,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Rangers,Dundee United,22:45,Skor,skor 1-1,11.3,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Rangers,Dundee United,22:45,IY,IY_UST_0.5,78.7,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Rangers,Dundee United,22:45,Korner,korner ALT_12.5,63.1,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Rangers,Dundee United,22:45,Sut,sut ALT_31.5,59.9,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,Rangers,Dundee United,22:45,Kart,kart UST_2.5,72.3,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,St. Johnstone,St. Mirren,22:45,Mac Sonucu,MS1,54.6,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,St. Johnstone,St. Mirren,22:45,Alt/Ust,UST_1.5,82.1,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,St. Johnstone,St. Mirren,22:45,Skor,skor 1-1,11.0,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,St. Johnstone,St. Mirren,22:45,IY,IY_UST_0.5,77.4,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,St. Johnstone,St. Mirren,22:45,Korner,korner UST_9.5,63.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,St. Johnstone,St. Mirren,22:45,Sut,sut ALT_29.5,61.2,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,SCO_1_premiership,St. Johnstone,St. Mirren,22:45,Kart,kart UST_2.5,71.9,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,NED_CUP_knvb-beker,Fortuna Sittard,FC Twente,23:00,Mac Sonucu,MS2,63.7,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,NED_CUP_knvb-beker,Fortuna Sittard,FC Twente,23:00,Alt/Ust,UST_1.5,88.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,NED_CUP_knvb-beker,Fortuna Sittard,FC Twente,23:00,Skor,skor 1-2,9.3,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,NED_CUP_knvb-beker,Fortuna Sittard,FC Twente,23:00,IY,IY_UST_0.5,79.8,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,NED_CUP_knvb-beker,Fortuna Sittard,FC Twente,23:00,Korner,korner ALT_11.5,64.2,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,NED_CUP_knvb-beker,Fortuna Sittard,FC Twente,23:00,Sut,sut UST_28.5,57.4,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,NED_CUP_knvb-beker,Fortuna Sittard,FC Twente,23:00,Kart,kart ALT_4.5,76.5,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Aston Villa,Everton,23:15,Mac Sonucu,MS1,44.5,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Aston Villa,Everton,23:15,Alt/Ust,UST_1.5,75.4,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Aston Villa,Everton,23:15,Skor,skor 1-1,13.1,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Aston Villa,Everton,23:15,IY,IY_UST_0.5,65.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Aston Villa,Everton,23:15,Korner,korner ALT_10.5,62.3,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Aston Villa,Everton,23:15,Sut,sut ALT_28.5,58.6,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Aston Villa,Everton,23:15,Kart,kart ALT_5.5,71.5,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Bournemouth,Brighton,23:15,Mac Sonucu,MS1,38.7,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Bournemouth,Brighton,23:15,Alt/Ust,UST_1.5,77.4,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Bournemouth,Brighton,23:15,Skor,skor 1-1,13.0,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Bournemouth,Brighton,23:15,IY,IY_UST_0.5,70.5,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Bournemouth,Brighton,23:15,Korner,korner ALT_10.5,66.0,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Bournemouth,Brighton,23:15,Sut,sut ALT_28.5,58.3,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Bournemouth,Brighton,23:15,Kart,kart ALT_5.5,73.5,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Brentford,Arsenal,23:15,Mac Sonucu,MS1,50.2,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Brentford,Arsenal,23:15,Alt/Ust,UST_1.5,75.8,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Brentford,Arsenal,23:15,Skor,skor 1-1,12.6,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Brentford,Arsenal,23:15,IY,IY_UST_0.5,66.5,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Brentford,Arsenal,23:15,Korner,korner ALT_10.5,63.5,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Brentford,Arsenal,23:15,Sut,sut UST_25.5,59.2,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Brentford,Arsenal,23:15,Kart,kart ALT_5.5,70.0,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Newcastle,Man Utd,23:15,Mac Sonucu,MS1,52.0,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Newcastle,Man Utd,23:15,Alt/Ust,UST_1.5,78.3,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Newcastle,Man Utd,23:15,Skor,skor 1-1,12.1,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Newcastle,Man Utd,23:15,IY,IY_UST_0.5,68.2,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Newcastle,Man Utd,23:15,Korner,korner UST_8.5,62.4,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Newcastle,Man Utd,23:15,Sut,sut ALT_29.5,57.8,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ENG_1_premier-league,Newcastle,Man Utd,23:15,Kart,kart ALT_5.5,68.5,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,POR_2_liga-portugal-2,Leiria,Sporting CP B,23:15,Mac Sonucu,MS2,40.7,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,POR_2_liga-portugal-2,Leiria,Sporting CP B,23:15,Skor,skor 1-1,13.8,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_1_la-liga,FC Barcelona,Atlético de Madrid,23:30,Mac Sonucu,MS1,47.5,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_1_la-liga,FC Barcelona,Atlético de Madrid,23:30,Alt/Ust,UST_1.5,83.4,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_1_la-liga,FC Barcelona,Atlético de Madrid,23:30,Skor,skor 1-1,11.1,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_1_la-liga,FC Barcelona,Atlético de Madrid,23:30,IY,IY_UST_0.5,74.9,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_1_la-liga,FC Barcelona,Atlético de Madrid,23:30,Korner,korner UST_8.5,60.9,C,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_1_la-liga,FC Barcelona,Atlético de Madrid,23:30,Sut,sut ALT_28.5,58.6,B,bekliyor
+2026-12-02,2026-12-02T00:56+03:00,ESP_1_la-liga,FC Barcelona,Atlético de Madrid,23:30,Kart,kart UST_3.5,68.5,C,bekliyor

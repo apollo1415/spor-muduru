@@ -1,11 +1,11 @@
 # Ileriye donuk karne
 
-Guncelleme: 2026-12-02T00:56+03:00. Yalniz mac ONCESI kaydedilmis ve sonuclanmis tahminler.
+Guncelleme: 2026-12-03T06:06+03:00. Yalniz mac ONCESI kaydedilmis ve sonuclanmis tahminler.
 
 | uzman | n | tuttu | isabet % | ort. verilen olasilik % | Brier |
 |---|---|---|---|---|---|
-| Alt/Ust | 529 | 406 | 76.7 | 80.9 | 0.179 |
-| Alt/Ust / guven C | 529 | 406 | 76.7 | 80.9 | 0.179 |
+| Alt/Ust | 540 | 416 | 77.0 | 80.9 | 0.178 |
+| Alt/Ust / guven C | 540 | 416 | 77.0 | 80.9 | 0.178 |
 | IY | 36 | 23 | 63.9 | 72.6 | 0.242 |
 | IY / guven C | 36 | 23 | 63.9 | 72.6 | 0.242 |
 | IY/MS Korner | 261 | 183 | 70.1 | 70.2 | 0.209 |
@@ -15,14 +15,14 @@ Guncelleme: 2026-12-02T00:56+03:00. Yalniz mac ONCESI kaydedilmis ve sonuclanmis
 | Kart / guven C | 16 | 14 | 87.5 | 74.1 | 0.131 |
 | Korner | 148 | 95 | 64.2 | 64.3 | 0.229 |
 | Korner / guven C | 148 | 95 | 64.2 | 64.3 | 0.229 |
-| Mac Sonucu | 923 | 467 | 50.6 | 48.9 | 0.240 |
-| Mac Sonucu / guven B | 922 | 466 | 50.5 | 48.9 | 0.240 |
-| Mac Sonucu / guven C | 1 | 1 | 100.0 | 53.4 | 0.217 |
-| Skor | 923 | 97 | 10.5 | 11.7 | 0.094 |
-| Skor / guven C | 923 | 97 | 10.5 | 11.7 | 0.094 |
+| Mac Sonucu | 939 | 477 | 50.8 | 49.0 | 0.240 |
+| Mac Sonucu / guven B | 936 | 474 | 50.6 | 49.0 | 0.240 |
+| Mac Sonucu / guven C | 3 | 3 | 100.0 | 48.5 | 0.266 |
+| Skor | 939 | 97 | 10.3 | 11.7 | 0.093 |
+| Skor / guven C | 939 | 97 | 10.3 | 11.7 | 0.093 |
 | Sut | 41 | 23 | 56.1 | 58.5 | 0.245 |
 | Sut / guven B | 16 | 7 | 43.8 | 58.0 | 0.265 |
 | Sut / guven C | 25 | 16 | 64.0 | 58.8 | 0.232 |
-| TOPLAM | 2877 | 1308 | 45.5 | 46.2 | 0.178 |
+| TOPLAM | 2920 | 1328 | 45.5 | 46.1 | 0.177 |
 
-Bekleyen tahmin: 247. Toplam kayit: 4325.
+Bekleyen tahmin: 252. Toplam kayit: 4387.

@@ -1,0 +1,1518 @@
+{
+ "tarih": "2026-12-10",
+ "kesit": "2026-12-10T21:55+03:00",
+ "kaynak": "oladeeayo/open-matchday",
+ "envanter": 46,
+ "modellenen": 9,
+ "hesaplanamadi": 37,
+ "baslamis": 28,
+ "maclar": [
+  {
+   "lig": "SAU_1_pro-league",
+   "saat": "15:30",
+   "ev": "Abha",
+   "dep": "Al Riyadh",
+   "durum": "basladi/bitti",
+   "notlar": [],
+   "model": {
+    "lam_ev": 1.528,
+    "lam_dep": 1.29,
+    "n_ev": 7,
+    "n_dep": 7,
+    "gol": {
+     "MS1": 0.4195,
+     "MSX": 0.2687,
+     "MS2": 0.3118,
+     "CS_1X": 0.6882,
+     "CS_12": 0.7313,
+     "CS_X2": 0.5805,
+     "KG_VAR": 0.5769,
+     "KG_YOK": 0.4231,
+     "UST_0.5": 0.9309,
+     "ALT_0.5": 0.0691,
+     "UST_1.5": 0.7814,
+     "ALT_1.5": 0.2186,
+     "UST_2.5": 0.5348,
+     "ALT_2.5": 0.4652,
+     "UST_3.5": 0.3121,
+     "ALT_3.5": 0.6879,
+     "UST_4.5": 0.1551,
+     "ALT_4.5": 0.8449
+    },
+    "skorlar": [
+     [
+      "1-1",
+      0.1271
+     ],
+     [
+      "2-1",
+      0.09
+     ],
+     [
+      "1-0",
+      0.0819
+     ],
+     [
+      "1-2",
+      0.0759
+     ],
+     [
+      "2-0",
+      0.0698
+     ]
+    ],
+    "gol_araligi": {
+     "0-1": 0.2186,
+     "2-3": 0.4693,
+     "4+": 0.3121
+    },
+    "devre": {
+     "IY1": 0.3218,
+     "IYX": 0.4233,
+     "IY2": 0.2549,
+     "IY_UST_0.5": 0.7097,
+     "IY_UST_1.5": 0.3708
+    },
+    "iyms": {
+     "1/1": 0.2466,
+     "2/2": 0.1757,
+     "X/X": 0.1618,
+     "X/1": 0.1488,
+     "X/2": 0.1166,
+     "1/X": 0.0536,
+     "2/X": 0.0533,
+     "2/1": 0.0242,
+     "1/2": 0.0195
+    },
+    "iy_pay": [
+     0.45,
+     "on-kabul"
+    ]
+   },
+   "uzmanlar": {
+    "Mac Sonucu": {
+     "secim": "MS1",
+     "olasilik": 41.9,
+     "n": 7,
+     "guven": "B"
+    },
+    "Alt/Ust": {
+     "secim": "UST_1.5",
+     "olasilik": 78.1,
+     "n": 7,
+     "guven": "C"
+    },
+    "Skor": {
+     "secim": "skor 1-1",
+     "olasilik": 12.7,
+     "n": 7,
+     "guven": "C"
+    },
+    "IY": {
+     "secim": "IY_UST_0.5",
+     "olasilik": 71.0,
+     "n": 7,
+     "guven": "C"
+    },
+    "Korner": null,
+    "Sut": null,
+    "Kart": null,
+    "IY/MS Korner": null
+   }
+  },
+  {
+   "lig": "IND_1_super-league",
+   "saat": "17:00",
+   "ev": "Chennaiyin FC",
+   "dep": "Churchill Brothers",
+   "durum": "basladi/bitti",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "SAU_1_pro-league",
+   "saat": "17:45",
+   "ev": "Al Faisaly",
+   "dep": "Al Khaleej",
+   "durum": "basladi/bitti",
+   "notlar": [],
+   "model": {
+    "lam_ev": 1.491,
+    "lam_dep": 1.485,
+    "n_ev": 7,
+    "n_dep": 7,
+    "gol": {
+     "MS1": 0.3702,
+     "MSX": 0.2622,
+     "MS2": 0.3676,
+     "CS_1X": 0.6324,
+     "CS_12": 0.7378,
+     "CS_X2": 0.6298,
+     "KG_VAR": 0.6083,
+     "KG_YOK": 0.3917,
+     "UST_0.5": 0.9399,
+     "ALT_0.5": 0.0601,
+     "UST_1.5": 0.8062,
+     "ALT_1.5": 0.1938,
+     "UST_2.5": 0.5713,
+     "ALT_2.5": 0.4287,
+     "UST_3.5": 0.3473,
+     "ALT_3.5": 0.6527,
+     "UST_4.5": 0.1806,
+     "ALT_4.5": 0.8194
+    },
+    "skorlar": [
+     [
+      "1-1",
+      0.122
+     ],
+     [
+      "2-1",
+      0.0842
+     ],
+     [
+      "1-2",
+      0.0838
+     ],
+     [
+      "1-0",
+      0.067
+     ],
+     [
+      "0-1",
+      0.0667
+     ]
+    ],
+    "gol_araligi": {
+     "0-1": 0.1938,
+     "2-3": 0.4589,
+     "4+": 0.3473
+    },
+    "devre": {
+     "IY1": 0.2947,
+     "IYX": 0.4122,
+     "IY2": 0.293,
+     "IY_UST_0.5": 0.7285,
+     "IY_UST_1.5": 0.3963
+    },
+    "iyms": {
+     "1/1": 0.2147,
+     "2/2": 0.2129,
+     "X/X": 0.1528,
+     "X/1": 0.1319,
+     "X/2": 0.1311,
+     "1/X": 0.0547,
+     "2/X": 0.0547,
+     "2/1": 0.0237,
+     "1/2": 0.0235
+    },
+    "iy_pay": [
+     0.45,
+     "on-kabul"
+    ]
+   },
+   "uzmanlar": {
+    "Mac Sonucu": {
+     "secim": "MS1",
+     "olasilik": 37.0,
+     "n": 7,
+     "guven": "B"
+    },
+    "Alt/Ust": {
+     "secim": "UST_1.5",
+     "olasilik": 80.6,
+     "n": 7,
+     "guven": "C"
+    },
+    "Skor": {
+     "secim": "skor 1-1",
+     "olasilik": 12.2,
+     "n": 7,
+     "guven": "C"
+    },
+    "IY": {
+     "secim": "IY_UST_0.5",
+     "olasilik": 72.9,
+     "n": 7,
+     "guven": "C"
+    },
+    "Korner": null,
+    "Sut": null,
+    "Kart": null,
+    "IY/MS Korner": null
+   }
+  },
+  {
+   "lig": "EGY_1_premier-league",
+   "saat": "18:00",
+   "ev": "Asyut Petroleum",
+   "dep": "ZED",
+   "durum": "basladi/bitti",
+   "notlar": [],
+   "model": {
+    "lam_ev": 0.909,
+    "lam_dep": 1.186,
+    "n_ev": 5,
+    "n_dep": 5,
+    "gol": {
+     "MS1": 0.2705,
+     "MSX": 0.3174,
+     "MS2": 0.4121,
+     "CS_1X": 0.5879,
+     "CS_12": 0.6826,
+     "CS_X2": 0.7295,
+     "KG_VAR": 0.4253,
+     "KG_YOK": 0.5747,
+     "UST_0.5": 0.8663,
+     "ALT_0.5": 0.1337,
+     "UST_1.5": 0.6296,
+     "ALT_1.5": 0.3704,
+     "UST_2.5": 0.3489,
+     "ALT_2.5": 0.6511,
+     "UST_3.5": 0.1603,
+     "ALT_3.5": 0.8397,
+     "UST_4.5": 0.0616,
+     "ALT_4.5": 0.9384
+    },
+    "skorlar": [
+     [
+      "1-1",
+      0.1433
+     ],
+     [
+      "0-1",
+      0.1353
+     ],
+     [
+      "0-0",
+      0.1337
+     ],
+     [
+      "1-0",
+      0.1013
+     ],
+     [
+      "0-2",
+      0.0865
+     ]
+    ],
+    "gol_araligi": {
+     "0-1": 0.3704,
+     "2-3": 0.4693,
+     "4+": 0.1603
+    },
+    "devre": {
+     "IY1": 0.2109,
+     "IYX": 0.493,
+     "IY2": 0.2961,
+     "IY_UST_0.5": 0.6036,
+     "IY_UST_1.5": 0.2499
+    },
+    "iyms": {
+     "2/2": 0.2343,
+     "X/X": 0.2238,
+     "X/2": 0.1615,
+     "1/1": 0.1455,
+     "X/1": 0.1132,
+     "2/X": 0.047,
+     "1/X": 0.0466,
+     "1/2": 0.0163,
+     "2/1": 0.0118
+    },
+    "iy_pay": [
+     0.45,
+     "on-kabul"
+    ]
+   },
+   "uzmanlar": {
+    "Mac Sonucu": {
+     "secim": "MS2",
+     "olasilik": 41.2,
+     "n": 5,
+     "guven": "B"
+    },
+    "Alt/Ust": {
+     "secim": "ALT_3.5",
+     "olasilik": 84.0,
+     "n": 5,
+     "guven": "D"
+    },
+    "Skor": {
+     "secim": "skor 1-1",
+     "olasilik": 14.3,
+     "n": 5,
+     "guven": "C"
+    },
+    "IY": {
+     "secim": "IY_UST_0.5",
+     "olasilik": 60.4,
+     "n": 5,
+     "guven": "D"
+    },
+    "Korner": null,
+    "Sut": null,
+    "Kart": null,
+    "IY/MS Korner": null
+   }
+  },
+  {
+   "lig": "EGY_1_premier-league",
+   "saat": "18:00",
+   "ev": "Petrojet",
+   "dep": "Pyramids",
+   "durum": "basladi/bitti",
+   "notlar": [],
+   "model": {
+    "lam_ev": 0.765,
+    "lam_dep": 1.646,
+    "n_ev": 4,
+    "n_dep": 5,
+    "gol": {
+     "MS1": 0.1632,
+     "MSX": 0.2618,
+     "MS2": 0.5751,
+     "CS_1X": 0.4249,
+     "CS_12": 0.7382,
+     "CS_X2": 0.8368,
+     "KG_VAR": 0.4407,
+     "KG_YOK": 0.5593,
+     "UST_0.5": 0.9012,
+     "ALT_0.5": 0.0988,
+     "UST_1.5": 0.703,
+     "ALT_1.5": 0.297,
+     "UST_2.5": 0.4331,
+     "ALT_2.5": 0.5669,
+     "UST_3.5": 0.2236,
+     "ALT_3.5": 0.7764,
+     "UST_4.5": 0.0972,
+     "ALT_4.5": 0.9028
+    },
+    "skorlar": [
+     [
+      "0-1",
+      0.1386
+     ],
+     [
+      "1-1",
+      0.122
+     ],
+     [
+      "0-2",
+      0.1215
+     ],
+     [
+      "0-0",
+      0.0988
+     ],
+     [
+      "1-2",
+      0.093
+     ]
+    ],
+    "gol_araligi": {
+     "0-1": 0.297,
+     "2-3": 0.4794,
+     "4+": 0.2236
+    },
+    "devre": {
+     "IY1": 0.1494,
+     "IYX": 0.4436,
+     "IY2": 0.407,
+     "IY_UST_0.5": 0.6552,
+     "IY_UST_1.5": 0.3023
+    },
+    "iyms": {
+     "2/2": 0.353,
+     "X/2": 0.2003,
+     "X/X": 0.1778,
+     "1/1": 0.0846,
+     "X/1": 0.0701,
+     "2/X": 0.0425,
+     "1/X": 0.0414,
+     "1/2": 0.0218,
+     "2/1": 0.0085
+    },
+    "iy_pay": [
+     0.45,
+     "on-kabul"
+    ]
+   },
+   "uzmanlar": {
+    "Mac Sonucu": {
+     "secim": "MS2",
+     "olasilik": 57.5,
+     "n": 4,
+     "guven": "B"
+    },
+    "Alt/Ust": {
+     "secim": "ALT_3.5",
+     "olasilik": 77.6,
+     "n": 4,
+     "guven": "D"
+    },
+    "Skor": {
+     "secim": "skor 0-1",
+     "olasilik": 13.9,
+     "n": 4,
+     "guven": "C"
+    },
+    "IY": {
+     "secim": "IY_UST_0.5",
+     "olasilik": 65.5,
+     "n": 4,
+     "guven": "D"
+    },
+    "Korner": null,
+    "Sut": null,
+    "Kart": null,
+    "IY/MS Korner": null
+   }
+  },
+  {
+   "lig": "UEFA_1_conference-league",
+   "saat": "18:30",
+   "ev": "Kairat Almaty",
+   "dep": "U. Craiova",
+   "durum": "basladi/bitti",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "POL_3_division-2",
+   "saat": "20:00",
+   "ev": "Zawisza",
+   "dep": "Tychy",
+   "durum": "basladi/bitti",
+   "notlar": [],
+   "model": {
+    "lam_ev": 1.246,
+    "lam_dep": 1.602,
+    "n_ev": 6,
+    "n_dep": 4,
+    "gol": {
+     "MS1": 0.2881,
+     "MSX": 0.2644,
+     "MS2": 0.4475,
+     "CS_1X": 0.5525,
+     "CS_12": 0.7356,
+     "CS_X2": 0.7119,
+     "KG_VAR": 0.5781,
+     "KG_YOK": 0.4219,
+     "UST_0.5": 0.9328,
+     "ALT_0.5": 0.0672,
+     "UST_1.5": 0.7862,
+     "ALT_1.5": 0.2138,
+     "UST_2.5": 0.5419,
+     "ALT_2.5": 0.4581,
+     "UST_3.5": 0.3188,
+     "ALT_3.5": 0.6812,
+     "UST_4.5": 0.1599,
+     "ALT_4.5": 0.8401
+    },
+    "skorlar": [
+     [
+      "1-1",
+      0.1249
+     ],
+     [
+      "1-2",
+      0.0927
+     ],
+     [
+      "0-1",
+      0.0836
+     ],
+     [
+      "0-2",
+      0.0744
+     ],
+     [
+      "2-1",
+      0.0721
+     ]
+    ],
+    "gol_araligi": {
+     "0-1": 0.2138,
+     "2-3": 0.4675,
+     "4+": 0.3188
+    },
+    "devre": {
+     "IY1": 0.2405,
+     "IYX": 0.4196,
+     "IY2": 0.3398,
+     "IY_UST_0.5": 0.7134,
+     "IY_UST_1.5": 0.3756
+    },
+    "iyms": {
+     "2/2": 0.2661,
+     "1/1": 0.1609,
+     "X/X": 0.1587,
+     "X/2": 0.156,
+     "X/1": 0.1087,
+     "2/X": 0.0531,
+     "1/X": 0.0526,
+     "1/2": 0.0254,
+     "2/1": 0.0184
+    },
+    "iy_pay": [
+     0.45,
+     "on-kabul"
+    ]
+   },
+   "uzmanlar": {
+    "Mac Sonucu": {
+     "secim": "MS2",
+     "olasilik": 44.8,
+     "n": 4,
+     "guven": "B"
+    },
+    "Alt/Ust": {
+     "secim": "UST_1.5",
+     "olasilik": 78.6,
+     "n": 4,
+     "guven": "D"
+    },
+    "Skor": {
+     "secim": "skor 1-1",
+     "olasilik": 12.5,
+     "n": 4,
+     "guven": "C"
+    },
+    "IY": {
+     "secim": "IY_UST_0.5",
+     "olasilik": 71.3,
+     "n": 4,
+     "guven": "D"
+    },
+    "Korner": null,
+    "Sut": null,
+    "Kart": null,
+    "IY/MS Korner": null
+   }
+  },
+  {
+   "lig": "SAU_1_pro-league",
+   "saat": "20:30",
+   "ev": "Al Diriyah",
+   "dep": "Al Fayha",
+   "durum": "basladi/bitti",
+   "notlar": [],
+   "model": {
+    "lam_ev": 1.411,
+    "lam_dep": 1.283,
+    "n_ev": 7,
+    "n_dep": 7,
+    "gol": {
+     "MS1": 0.3908,
+     "MSX": 0.2775,
+     "MS2": 0.3317,
+     "CS_1X": 0.6683,
+     "CS_12": 0.7225,
+     "CS_X2": 0.6092,
+     "KG_VAR": 0.5563,
+     "KG_YOK": 0.4437,
+     "UST_0.5": 0.9226,
+     "ALT_0.5": 0.0774,
+     "UST_1.5": 0.7601,
+     "ALT_1.5": 0.2399,
+     "UST_2.5": 0.5049,
+     "ALT_2.5": 0.4951,
+     "UST_3.5": 0.2846,
+     "ALT_3.5": 0.7154,
+     "UST_4.5": 0.1362,
+     "ALT_4.5": 0.8638
+    },
+    "skorlar": [
+     [
+      "1-1",
+      0.1322
+     ],
+     [
+      "2-1",
+      0.0864
+     ],
+     [
+      "1-0",
+      0.0856
+     ],
+     [
+      "1-2",
+      0.0785
+     ],
+     [
+      "0-0",
+      0.0774
+     ]
+    ],
+    "gol_araligi": {
+     "0-1": 0.2399,
+     "2-3": 0.4755,
+     "4+": 0.2846
+    },
+    "devre": {
+     "IY1": 0.301,
+     "IYX": 0.4344,
+     "IY2": 0.2645,
+     "IY_UST_0.5": 0.6938,
+     "IY_UST_1.5": 0.3506
+    },
+    "iyms": {
+     "1/1": 0.2261,
+     "2/2": 0.1876,
+     "X/X": 0.1711,
+     "X/1": 0.1428,
+     "X/2": 0.1247,
+     "1/X": 0.0533,
+     "2/X": 0.0531,
+     "2/1": 0.0219,
+     "1/2": 0.0194
+    },
+    "iy_pay": [
+     0.45,
+     "on-kabul"
+    ]
+   },
+   "uzmanlar": {
+    "Mac Sonucu": {
+     "secim": "MS1",
+     "olasilik": 39.1,
+     "n": 7,
+     "guven": "B"
+    },
+    "Alt/Ust": {
+     "secim": "UST_1.5",
+     "olasilik": 76.0,
+     "n": 7,
+     "guven": "C"
+    },
+    "Skor": {
+     "secim": "skor 1-1",
+     "olasilik": 13.2,
+     "n": 7,
+     "guven": "C"
+    },
+    "IY": {
+     "secim": "IY_UST_0.5",
+     "olasilik": 69.4,
+     "n": 7,
+     "guven": "C"
+    },
+    "Korner": null,
+    "Sut": null,
+    "Kart": null,
+    "IY/MS Korner": null
+   }
+  },
+  {
+   "lig": "UEFA_1_conference-league",
+   "saat": "20:45",
+   "ev": "Brann",
+   "dep": "Braga",
+   "durum": "basladi/bitti",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_conference-league",
+   "saat": "20:45",
+   "ev": "Copenhagen",
+   "dep": "Lugano",
+   "durum": "basladi/bitti",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_conference-league",
+   "saat": "20:45",
+   "ev": "Freiburg",
+   "dep": "Panathinaikos",
+   "durum": "basladi/bitti",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_conference-league",
+   "saat": "20:45",
+   "ev": "Getafe",
+   "dep": "Inter Escaldes",
+   "durum": "basladi/bitti",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_conference-league",
+   "saat": "20:45",
+   "ev": "Iberia Tbilisi",
+   "dep": "Crvena Zvezda",
+   "durum": "basladi/bitti",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_conference-league",
+   "saat": "20:45",
+   "ev": "KuPS Kuopio",
+   "dep": "CSKA Sofia",
+   "durum": "basladi/bitti",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_conference-league",
+   "saat": "20:45",
+   "ev": "L. Red Imps",
+   "dep": "Midtjylland",
+   "durum": "basladi/bitti",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_conference-league",
+   "saat": "20:45",
+   "ev": "Riga",
+   "dep": "Atalanta",
+   "durum": "basladi/bitti",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_conference-league",
+   "saat": "20:45",
+   "ev": "Trabzonspor",
+   "dep": "Jablonec",
+   "durum": "basladi/bitti",
+   "notlar": [
+    "takimlar farkli liglerden (TUR_1_super-lig / CZE_1_chance-liga): lig gucu farki modellenemedi"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_europa-league",
+   "saat": "20:45",
+   "ev": "AZ Alkmaar",
+   "dep": "Sturm Graz",
+   "durum": "basladi/bitti",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_europa-league",
+   "saat": "20:45",
+   "ev": "Anderlecht",
+   "dep": "Hoffenheim",
+   "durum": "basladi/bitti",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_europa-league",
+   "saat": "20:45",
+   "ev": "Ararat-Armenia",
+   "dep": "N.E.C.",
+   "durum": "basladi/bitti",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_europa-league",
+   "saat": "20:45",
+   "ev": "Celje",
+   "dep": "Olympiacos",
+   "durum": "basladi/bitti",
+   "notlar": [
+    "takimlar farkli liglerden (SVN_1_prva-liga / GRE_1_super-league): lig gucu farki modellenemedi"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_europa-league",
+   "saat": "20:45",
+   "ev": "H. Beer-Sheva",
+   "dep": "Juventus",
+   "durum": "basladi/bitti",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_europa-league",
+   "saat": "20:45",
+   "ev": "Jagiellonia",
+   "dep": "Crystal Palace",
+   "durum": "basladi/bitti",
+   "notlar": [
+    "takimlar farkli liglerden (POL_1_ekstraklasa / ENG_1_premier-league): lig gucu farki modellenemedi"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_europa-league",
+   "saat": "20:45",
+   "ev": "Marseille",
+   "dep": "Celta",
+   "durum": "basladi/bitti",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_europa-league",
+   "saat": "20:45",
+   "ev": "Omonia",
+   "dep": "Celtic",
+   "durum": "basladi/bitti",
+   "notlar": [
+    "takimlar farkli liglerden (CYP_1_first-division / SCO_1_premiership): lig gucu farki modellenemedi"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_europa-league",
+   "saat": "20:45",
+   "ev": "Rennes",
+   "dep": "GNK Dinamo",
+   "durum": "basladi/bitti",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "EGY_1_premier-league",
+   "saat": "21:00",
+   "ev": "Abu Qir Semad",
+   "dep": "Smouha",
+   "durum": "basladi/bitti",
+   "notlar": [],
+   "model": {
+    "lam_ev": 0.822,
+    "lam_dep": 1.227,
+    "n_ev": 4,
+    "n_dep": 5,
+    "gol": {
+     "MS1": 0.2378,
+     "MSX": 0.3163,
+     "MS2": 0.4458,
+     "CS_1X": 0.5542,
+     "CS_12": 0.6837,
+     "CS_X2": 0.7622,
+     "KG_VAR": 0.4066,
+     "KG_YOK": 0.5934,
+     "UST_0.5": 0.8607,
+     "ALT_0.5": 0.1393,
+     "UST_1.5": 0.6175,
+     "ALT_1.5": 0.3825,
+     "UST_2.5": 0.3366,
+     "ALT_2.5": 0.6634,
+     "UST_3.5": 0.1518,
+     "ALT_3.5": 0.8482,
+     "UST_4.5": 0.0572,
+     "ALT_4.5": 0.9428
+    },
+    "skorlar": [
+     [
+      "0-1",
+      0.1477
+     ],
+     [
+      "1-1",
+      0.1404
+     ],
+     [
+      "0-0",
+      0.1393
+     ],
+     [
+      "0-2",
+      0.0969
+     ],
+     [
+      "1-0",
+      0.0956
+     ]
+    ],
+    "gol_araligi": {
+     "0-1": 0.3825,
+     "2-3": 0.4657,
+     "4+": 0.1518
+    },
+    "devre": {
+     "IY1": 0.1893,
+     "IYX": 0.4962,
+     "IY2": 0.3146,
+     "IY_UST_0.5": 0.5958,
+     "IY_UST_1.5": 0.2421
+    },
+    "iyms": {
+     "2/2": 0.2561,
+     "X/X": 0.2266,
+     "X/2": 0.1733,
+     "1/1": 0.1259,
+     "X/1": 0.1019,
+     "2/X": 0.0452,
+     "1/X": 0.0446,
+     "1/2": 0.0164,
+     "2/1": 0.0101
+    },
+    "iy_pay": [
+     0.45,
+     "on-kabul"
+    ]
+   },
+   "uzmanlar": {
+    "Mac Sonucu": {
+     "secim": "MS2",
+     "olasilik": 44.6,
+     "n": 4,
+     "guven": "B"
+    },
+    "Alt/Ust": {
+     "secim": "ALT_3.5",
+     "olasilik": 84.8,
+     "n": 4,
+     "guven": "D"
+    },
+    "Skor": {
+     "secim": "skor 0-1",
+     "olasilik": 14.8,
+     "n": 4,
+     "guven": "C"
+    },
+    "IY": {
+     "secim": "IY_UST_0.5",
+     "olasilik": 59.6,
+     "n": 4,
+     "guven": "D"
+    },
+    "Korner": null,
+    "Sut": null,
+    "Kart": null,
+    "IY/MS Korner": null
+   }
+  },
+  {
+   "lig": "EGY_1_premier-league",
+   "saat": "21:00",
+   "ev": "Ghazl El Mahallah",
+   "dep": "Al Ahly",
+   "durum": "basladi/bitti",
+   "notlar": [],
+   "model": {
+    "lam_ev": 0.806,
+    "lam_dep": 1.361,
+    "n_ev": 5,
+    "n_dep": 4,
+    "gol": {
+     "MS1": 0.2118,
+     "MSX": 0.2992,
+     "MS2": 0.4889,
+     "CS_1X": 0.5111,
+     "CS_12": 0.7008,
+     "CS_X2": 0.7882,
+     "KG_VAR": 0.4214,
+     "KG_YOK": 0.5786,
+     "UST_0.5": 0.8754,
+     "ALT_0.5": 0.1246,
+     "UST_1.5": 0.6473,
+     "ALT_1.5": 0.3527,
+     "UST_2.5": 0.3683,
+     "ALT_2.5": 0.6317,
+     "UST_3.5": 0.1741,
+     "ALT_3.5": 0.8259,
+     "UST_4.5": 0.0689,
+     "ALT_4.5": 0.9311
+    },
+    "skorlar": [
+     [
+      "0-1",
+      0.1458
+     ],
+     [
+      "1-1",
+      0.1357
+     ],
+     [
+      "0-0",
+      0.1246
+     ],
+     [
+      "0-2",
+      0.1061
+     ],
+     [
+      "1-2",
+      0.0855
+     ]
+    ],
+    "gol_araligi": {
+     "0-1": 0.3527,
+     "2-3": 0.4731,
+     "4+": 0.1741
+    },
+    "devre": {
+     "IY1": 0.176,
+     "IYX": 0.4791,
+     "IY2": 0.3448,
+     "IY_UST_0.5": 0.6161,
+     "IY_UST_1.5": 0.2617
+    },
+    "iyms": {
+     "2/2": 0.2871,
+     "X/X": 0.2102,
+     "X/2": 0.1835,
+     "1/1": 0.1114,
+     "X/1": 0.0907,
+     "2/X": 0.0449,
+     "1/X": 0.0441,
+     "1/2": 0.0183,
+     "2/1": 0.0097
+    },
+    "iy_pay": [
+     0.45,
+     "on-kabul"
+    ]
+   },
+   "uzmanlar": {
+    "Mac Sonucu": {
+     "secim": "MS2",
+     "olasilik": 48.9,
+     "n": 4,
+     "guven": "B"
+    },
+    "Alt/Ust": {
+     "secim": "ALT_3.5",
+     "olasilik": 82.6,
+     "n": 4,
+     "guven": "D"
+    },
+    "Skor": {
+     "secim": "skor 0-1",
+     "olasilik": 14.6,
+     "n": 4,
+     "guven": "C"
+    },
+    "IY": {
+     "secim": "IY_UST_0.5",
+     "olasilik": 61.6,
+     "n": 4,
+     "guven": "D"
+    },
+    "Korner": null,
+    "Sut": null,
+    "Kart": null,
+    "IY/MS Korner": null
+   }
+  },
+  {
+   "lig": "ENG_3_league-one",
+   "saat": "23:00",
+   "ev": "Leicester City",
+   "dep": "Sheffield Wednesday",
+   "durum": "baslamadi",
+   "notlar": [],
+   "model": {
+    "lam_ev": 1.401,
+    "lam_dep": 1.377,
+    "n_ev": 8,
+    "n_dep": 9,
+    "gol": {
+     "MS1": 0.369,
+     "MSX": 0.2731,
+     "MS2": 0.3579,
+     "CS_1X": 0.6421,
+     "CS_12": 0.7269,
+     "CS_X2": 0.631,
+     "KG_VAR": 0.5731,
+     "KG_YOK": 0.4269,
+     "UST_0.5": 0.9283,
+     "ALT_0.5": 0.0717,
+     "UST_1.5": 0.7748,
+     "ALT_1.5": 0.2252,
+     "UST_2.5": 0.5254,
+     "ALT_2.5": 0.4746,
+     "UST_3.5": 0.3033,
+     "ALT_3.5": 0.6967,
+     "UST_4.5": 0.149,
+     "ALT_4.5": 0.851
+    },
+    "skorlar": [
+     [
+      "1-1",
+      0.1295
+     ],
+     [
+      "2-1",
+      0.084
+     ],
+     [
+      "1-2",
+      0.0826
+     ],
+     [
+      "1-0",
+      0.0775
+     ],
+     [
+      "0-1",
+      0.076
+     ]
+    ],
+    "gol_araligi": {
+     "0-1": 0.2252,
+     "2-3": 0.4715,
+     "4+": 0.3033
+    },
+    "devre": {
+     "IY1": 0.2906,
+     "IYX": 0.4258,
+     "IY2": 0.2837,
+     "IY_UST_0.5": 0.7076,
+     "IY_UST_1.5": 0.3682
+    },
+    "iyms": {
+     "1/1": 0.2134,
+     "2/2": 0.2062,
+     "X/X": 0.1654,
+     "X/1": 0.1339,
+     "X/2": 0.1306,
+     "1/X": 0.0539,
+     "2/X": 0.0539,
+     "2/1": 0.0217,
+     "1/2": 0.0212
+    },
+    "iy_pay": [
+     0.454,
+     "veri"
+    ],
+    "korner": {
+     "bekl_ev": 5.95,
+     "bekl_dep": 5.09,
+     "n_ev": 8,
+     "n_dep": 9,
+     "vmr": 1.13,
+     "BEKLENEN": 11.0377,
+     "UST_10.5": 0.5369,
+     "ALT_10.5": 0.4631,
+     "UST_11.5": 0.4248,
+     "ALT_11.5": 0.5752,
+     "UST_12.5": 0.3218,
+     "ALT_12.5": 0.6782,
+     "EV_COK": 0.5418,
+     "ESIT": 0.1177,
+     "DEP_COK": 0.3405
+    },
+    "sut": {
+     "bekl_ev": 15.31,
+     "bekl_dep": 11.87,
+     "n_ev": 8,
+     "n_dep": 9,
+     "vmr": 1.18,
+     "BEKLENEN": 27.1746,
+     "UST_26.5": 0.5316,
+     "ALT_26.5": 0.4684,
+     "UST_27.5": 0.4612,
+     "ALT_27.5": 0.5388,
+     "UST_28.5": 0.3929,
+     "ALT_28.5": 0.6071,
+     "EV_COK": 0.7136,
+     "ESIT": 0.0621,
+     "DEP_COK": 0.2244
+    },
+    "isabet": {
+     "bekl_ev": 4.5,
+     "bekl_dep": 4.18,
+     "n_ev": 8,
+     "n_dep": 9,
+     "vmr": 1.0,
+     "BEKLENEN": 8.6765,
+     "UST_7.5": 0.6369,
+     "ALT_7.5": 0.3631,
+     "UST_8.5": 0.501,
+     "ALT_8.5": 0.499,
+     "UST_9.5": 0.3701,
+     "ALT_9.5": 0.6299,
+     "EV_COK": 0.4735,
+     "ESIT": 0.1368,
+     "DEP_COK": 0.3897
+    },
+    "kart": {
+     "bekl_ev": 1.54,
+     "bekl_dep": 2.33,
+     "n_ev": 8,
+     "n_dep": 9,
+     "vmr": 1.07,
+     "BEKLENEN": 3.868,
+     "UST_2.5": 0.732,
+     "ALT_2.5": 0.268,
+     "UST_3.5": 0.5344,
+     "ALT_3.5": 0.4656,
+     "UST_4.5": 0.3462,
+     "ALT_4.5": 0.6538,
+     "EV_COK": 0.2509,
+     "ESIT": 0.1968,
+     "DEP_COK": 0.5523
+    }
+   },
+   "uzmanlar": {
+    "Mac Sonucu": {
+     "secim": "MS1",
+     "olasilik": 36.9,
+     "n": 8,
+     "guven": "B"
+    },
+    "Alt/Ust": {
+     "secim": "UST_1.5",
+     "olasilik": 77.5,
+     "n": 8,
+     "guven": "C"
+    },
+    "Skor": {
+     "secim": "skor 1-1",
+     "olasilik": 13.0,
+     "n": 8,
+     "guven": "C"
+    },
+    "IY": {
+     "secim": "IY_UST_0.5",
+     "olasilik": 70.8,
+     "n": 8,
+     "guven": "C"
+    },
+    "Korner": {
+     "secim": "korner ALT_12.5",
+     "olasilik": 67.8,
+     "n": 8,
+     "guven": "C"
+    },
+    "Sut": {
+     "secim": "sut ALT_28.5",
+     "olasilik": 60.7,
+     "n": 8,
+     "guven": "B"
+    },
+    "Kart": {
+     "secim": "kart UST_2.5",
+     "olasilik": 73.2,
+     "n": 8,
+     "guven": "C"
+    },
+    "IY/MS Korner": null
+   }
+  },
+  {
+   "lig": "UEFA_1_conference-league",
+   "saat": "23:00",
+   "ev": "Aarhus",
+   "dep": "Twente",
+   "durum": "baslamadi",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_conference-league",
+   "saat": "23:00",
+   "ev": "Brighton",
+   "dep": "Monaco",
+   "durum": "baslamadi",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_conference-league",
+   "saat": "23:00",
+   "ev": "Egnatia",
+   "dep": "Kauno Žalgiris",
+   "durum": "baslamadi",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_conference-league",
+   "saat": "23:00",
+   "ev": "Hajduk Split",
+   "dep": "Nordsjælland",
+   "durum": "baslamadi",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_conference-league",
+   "saat": "23:00",
+   "ev": "Hearts",
+   "dep": "Borac",
+   "durum": "baslamadi",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_conference-league",
+   "saat": "23:00",
+   "ev": "Mjällby",
+   "dep": "Pafos",
+   "durum": "baslamadi",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_conference-league",
+   "saat": "23:00",
+   "ev": "Sint-Truidense",
+   "dep": "Ajax",
+   "durum": "baslamadi",
+   "notlar": [
+    "takimlar farkli liglerden (BEL_1_pro-league / NED_1_eredivisie): lig gucu farki modellenemedi"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_conference-league",
+   "saat": "23:00",
+   "ev": "Thun",
+   "dep": "Gent",
+   "durum": "baslamadi",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_europa-league",
+   "saat": "23:00",
+   "ev": "Benfica",
+   "dep": "OFI Crete",
+   "durum": "baslamadi",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_europa-league",
+   "saat": "23:00",
+   "ev": "Bournemouth",
+   "dep": "Viktoria Plzen",
+   "durum": "baslamadi",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_europa-league",
+   "saat": "23:00",
+   "ev": "Lech Poznan",
+   "dep": "Ferencváros",
+   "durum": "baslamadi",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_europa-league",
+   "saat": "23:00",
+   "ev": "Leverkusen",
+   "dep": "Besiktas",
+   "durum": "baslamadi",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_europa-league",
+   "saat": "23:00",
+   "ev": "Levski Sofia",
+   "dep": "Lillestrøm",
+   "durum": "baslamadi",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_europa-league",
+   "saat": "23:00",
+   "ev": "Lyon",
+   "dep": "Union SG",
+   "durum": "baslamadi",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_europa-league",
+   "saat": "23:00",
+   "ev": "Milan",
+   "dep": "Sunderland",
+   "durum": "baslamadi",
+   "notlar": [
+    "takimlar farkli liglerden (ITA_1_serie-a / ENG_1_premier-league): lig gucu farki modellenemedi"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_europa-league",
+   "saat": "23:00",
+   "ev": "Real Sociedad",
+   "dep": "Torreense",
+   "durum": "baslamadi",
+   "notlar": [
+    "takimlar farkli liglerden (ESP_1_la-liga / POR_2_liga-portugal-2): lig gucu farki modellenemedi"
+   ],
+   "sonuc": "hesaplanamadi"
+  },
+  {
+   "lig": "UEFA_1_europa-league",
+   "saat": "23:00",
+   "ev": "Salzburg",
+   "dep": "Sparta Praha",
+   "durum": "baslamadi",
+   "notlar": [
+    "yeterli gecmis mac yok"
+   ],
+   "sonuc": "hesaplanamadi"
+  }
+ ]
+}

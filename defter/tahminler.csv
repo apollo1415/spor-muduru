@@ -6236,10 +6236,17 @@
 2026-12-09,2026-12-09T20:21+03:00,ESP_2_segunda-division,Granada,Tenerife,23:00,Alt/Ust,UST_1.5,76.9,C,tuttu
 2026-12-09,2026-12-09T20:21+03:00,ESP_2_segunda-division,Granada,Tenerife,23:00,Skor,skor 1-1,11.3,C,tutmadi
 2026-12-09,2026-12-09T20:21+03:00,ESP_2_segunda-division,Granada,Tenerife,23:00,IY,IY_UST_0.5,70.2,C,veri_yok
-2026-12-10,2026-12-10T21:55+03:00,ENG_3_league-one,Leicester City,Sheffield Wednesday,23:00,Mac Sonucu,MS1,36.9,B,bekliyor
-2026-12-10,2026-12-10T21:55+03:00,ENG_3_league-one,Leicester City,Sheffield Wednesday,23:00,Alt/Ust,UST_1.5,77.5,C,bekliyor
-2026-12-10,2026-12-10T21:55+03:00,ENG_3_league-one,Leicester City,Sheffield Wednesday,23:00,Skor,skor 1-1,13.0,C,bekliyor
-2026-12-10,2026-12-10T21:55+03:00,ENG_3_league-one,Leicester City,Sheffield Wednesday,23:00,IY,IY_UST_0.5,70.8,C,bekliyor
-2026-12-10,2026-12-10T21:55+03:00,ENG_3_league-one,Leicester City,Sheffield Wednesday,23:00,Korner,korner ALT_12.5,67.8,C,bekliyor
-2026-12-10,2026-12-10T21:55+03:00,ENG_3_league-one,Leicester City,Sheffield Wednesday,23:00,Sut,sut ALT_28.5,60.7,B,bekliyor
-2026-12-10,2026-12-10T21:55+03:00,ENG_3_league-one,Leicester City,Sheffield Wednesday,23:00,Kart,kart UST_2.5,73.2,C,bekliyor
+2026-12-10,2026-12-10T21:55+03:00,ENG_3_league-one,Leicester City,Sheffield Wednesday,23:00,Mac Sonucu,MS1,36.9,B,tuttu
+2026-12-10,2026-12-10T21:55+03:00,ENG_3_league-one,Leicester City,Sheffield Wednesday,23:00,Alt/Ust,UST_1.5,77.5,C,tuttu
+2026-12-10,2026-12-10T21:55+03:00,ENG_3_league-one,Leicester City,Sheffield Wednesday,23:00,Skor,skor 1-1,13.0,C,tutmadi
+2026-12-10,2026-12-10T21:55+03:00,ENG_3_league-one,Leicester City,Sheffield Wednesday,23:00,IY,IY_UST_0.5,70.8,C,veri_yok
+2026-12-10,2026-12-10T21:55+03:00,ENG_3_league-one,Leicester City,Sheffield Wednesday,23:00,Korner,korner ALT_12.5,67.8,C,veri_yok
+2026-12-10,2026-12-10T21:55+03:00,ENG_3_league-one,Leicester City,Sheffield Wednesday,23:00,Sut,sut ALT_28.5,60.7,B,veri_yok
+2026-12-10,2026-12-10T21:55+03:00,ENG_3_league-one,Leicester City,Sheffield Wednesday,23:00,Kart,kart UST_2.5,73.2,C,veri_yok
+2026-12-11,2026-12-11T23:06+03:00,POR_1_primeira-liga,Académico,FC Arouca,23:15,Mac Sonucu,MS2,37.8,B,bekliyor
+2026-12-11,2026-12-11T23:06+03:00,POR_1_primeira-liga,Académico,FC Arouca,23:15,Alt/Ust,UST_1.5,74.0,C,bekliyor
+2026-12-11,2026-12-11T23:06+03:00,POR_1_primeira-liga,Académico,FC Arouca,23:15,Skor,skor 1-1,13.6,C,bekliyor
+2026-12-11,2026-12-11T23:06+03:00,POR_1_primeira-liga,Académico,FC Arouca,23:15,IY,IY_UST_0.5,65.6,C,bekliyor
+2026-12-11,2026-12-11T23:06+03:00,POR_1_primeira-liga,Académico,FC Arouca,23:15,Korner,korner UST_7.5,64.2,C,bekliyor
+2026-12-11,2026-12-11T23:06+03:00,POR_1_primeira-liga,Académico,FC Arouca,23:15,Sut,sut ALT_26.5,57.6,B,bekliyor
+2026-12-11,2026-12-11T23:06+03:00,POR_1_primeira-liga,Académico,FC Arouca,23:15,Kart,kart UST_3.5,69.3,C,bekliyor

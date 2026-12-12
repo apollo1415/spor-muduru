@@ -6243,10 +6243,121 @@
 2026-12-10,2026-12-10T21:55+03:00,ENG_3_league-one,Leicester City,Sheffield Wednesday,23:00,Korner,korner ALT_12.5,67.8,C,veri_yok
 2026-12-10,2026-12-10T21:55+03:00,ENG_3_league-one,Leicester City,Sheffield Wednesday,23:00,Sut,sut ALT_28.5,60.7,B,veri_yok
 2026-12-10,2026-12-10T21:55+03:00,ENG_3_league-one,Leicester City,Sheffield Wednesday,23:00,Kart,kart UST_2.5,73.2,C,veri_yok
-2026-12-11,2026-12-11T23:06+03:00,POR_1_primeira-liga,Académico,FC Arouca,23:15,Mac Sonucu,MS2,37.8,B,bekliyor
-2026-12-11,2026-12-11T23:06+03:00,POR_1_primeira-liga,Académico,FC Arouca,23:15,Alt/Ust,UST_1.5,74.0,C,bekliyor
-2026-12-11,2026-12-11T23:06+03:00,POR_1_primeira-liga,Académico,FC Arouca,23:15,Skor,skor 1-1,13.6,C,bekliyor
-2026-12-11,2026-12-11T23:06+03:00,POR_1_primeira-liga,Académico,FC Arouca,23:15,IY,IY_UST_0.5,65.6,C,bekliyor
-2026-12-11,2026-12-11T23:06+03:00,POR_1_primeira-liga,Académico,FC Arouca,23:15,Korner,korner UST_7.5,64.2,C,bekliyor
-2026-12-11,2026-12-11T23:06+03:00,POR_1_primeira-liga,Académico,FC Arouca,23:15,Sut,sut ALT_26.5,57.6,B,bekliyor
-2026-12-11,2026-12-11T23:06+03:00,POR_1_primeira-liga,Académico,FC Arouca,23:15,Kart,kart UST_3.5,69.3,C,bekliyor
+2026-12-11,2026-12-11T23:06+03:00,POR_1_primeira-liga,Académico,FC Arouca,23:15,Mac Sonucu,MS2,37.8,B,tutmadi
+2026-12-11,2026-12-11T23:06+03:00,POR_1_primeira-liga,Académico,FC Arouca,23:15,Alt/Ust,UST_1.5,74.0,C,tuttu
+2026-12-11,2026-12-11T23:06+03:00,POR_1_primeira-liga,Académico,FC Arouca,23:15,Skor,skor 1-1,13.6,C,tuttu
+2026-12-11,2026-12-11T23:06+03:00,POR_1_primeira-liga,Académico,FC Arouca,23:15,IY,IY_UST_0.5,65.6,C,veri_yok
+2026-12-11,2026-12-11T23:06+03:00,POR_1_primeira-liga,Académico,FC Arouca,23:15,Korner,korner UST_7.5,64.2,C,veri_yok
+2026-12-11,2026-12-11T23:06+03:00,POR_1_primeira-liga,Académico,FC Arouca,23:15,Sut,sut ALT_26.5,57.6,B,veri_yok
+2026-12-11,2026-12-11T23:06+03:00,POR_1_primeira-liga,Académico,FC Arouca,23:15,Kart,kart UST_3.5,69.3,C,veri_yok
+2026-12-12,2026-12-12T21:55+03:00,BEL_2_challenger-pro-league,Francs Borains,Patro Eisden,22:00,Mac Sonucu,MS1,47.2,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BEL_2_challenger-pro-league,Francs Borains,Patro Eisden,22:00,Alt/Ust,UST_1.5,83.3,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BEL_2_challenger-pro-league,Francs Borains,Patro Eisden,22:00,Skor,skor 1-1,11.2,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BEL_2_challenger-pro-league,Francs Borains,Patro Eisden,22:00,IY,IY_UST_0.5,75.0,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BOL_1_division-profesional,ABB,Nacional Potosí,22:00,Mac Sonucu,MS2,43.0,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BOL_1_division-profesional,ABB,Nacional Potosí,22:00,Alt/Ust,UST_1.5,82.6,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BOL_1_division-profesional,ABB,Nacional Potosí,22:00,Skor,skor 1-1,11.5,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BOL_1_division-profesional,ABB,Nacional Potosí,22:00,IY,IY_UST_0.5,74.5,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BOL_1_division-profesional,GV San José,Independiente Petrolero,22:00,Mac Sonucu,MS2,38.1,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BOL_1_division-profesional,GV San José,Independiente Petrolero,22:00,Alt/Ust,UST_1.5,82.5,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BOL_1_division-profesional,GV San José,Independiente Petrolero,22:00,Skor,skor 1-1,11.7,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BOL_1_division-profesional,GV San José,Independiente Petrolero,22:00,IY,IY_UST_0.5,74.4,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BOL_1_division-profesional,Real Tomayapo,Universitario de Vinto,22:00,Mac Sonucu,MS1,38.0,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BOL_1_division-profesional,Real Tomayapo,Universitario de Vinto,22:00,Alt/Ust,UST_1.5,78.0,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BOL_1_division-profesional,Real Tomayapo,Universitario de Vinto,22:00,Skor,skor 1-1,12.8,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BOL_1_division-profesional,Real Tomayapo,Universitario de Vinto,22:00,IY,IY_UST_0.5,70.8,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_2_ligue-2,FC Metz,Stade de Reims,22:00,Mac Sonucu,MS2,38.5,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_2_ligue-2,FC Metz,Stade de Reims,22:00,Alt/Ust,UST_1.5,78.1,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_2_ligue-2,FC Metz,Stade de Reims,22:00,Skor,skor 1-1,12.8,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_2_ligue-2,FC Metz,Stade de Reims,22:00,IY,IY_UST_0.5,70.9,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,POL_1_ekstraklasa,Slask Wroclaw,Gornik Zabrze,22:15,Mac Sonucu,MS2,53.7,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,POL_1_ekstraklasa,Slask Wroclaw,Gornik Zabrze,22:15,Skor,skor 1-1,12.2,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,GER_2_2-bundesliga,Dynamo Dresden,Energie Cottbus,22:30,Mac Sonucu,MS1,51.1,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,GER_2_2-bundesliga,Dynamo Dresden,Energie Cottbus,22:30,Alt/Ust,UST_1.5,80.5,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,GER_2_2-bundesliga,Dynamo Dresden,Energie Cottbus,22:30,Skor,skor 1-1,11.7,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,GER_2_2-bundesliga,Dynamo Dresden,Energie Cottbus,22:30,IY,IY_UST_0.5,73.8,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,GER_2_2-bundesliga,Dynamo Dresden,Energie Cottbus,22:30,Korner,korner ALT_12.5,65.1,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,GER_2_2-bundesliga,Dynamo Dresden,Energie Cottbus,22:30,Sut,sut ALT_31.5,57.4,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,GER_2_2-bundesliga,Dynamo Dresden,Energie Cottbus,22:30,Kart,kart ALT_5.5,74.3,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,SUI_1_super-league,Young Boys,Lausanne,22:30,Mac Sonucu,MS1,57.2,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,SUI_1_super-league,Young Boys,Lausanne,22:30,Alt/Ust,UST_1.5,87.1,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,SUI_1_super-league,Young Boys,Lausanne,22:30,Skor,skor 2-1,9.5,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,SUI_1_super-league,Young Boys,Lausanne,22:30,IY,IY_UST_0.5,78.3,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BEL_1_pro-league,Waasland-Beveren,Cercle Brugge KSV,22:45,Mac Sonucu,MS1,48.8,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BEL_1_pro-league,Waasland-Beveren,Cercle Brugge KSV,22:45,Alt/Ust,UST_1.5,81.6,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BEL_1_pro-league,Waasland-Beveren,Cercle Brugge KSV,22:45,Skor,skor 1-1,11.6,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BEL_1_pro-league,Waasland-Beveren,Cercle Brugge KSV,22:45,IY,IY_UST_0.5,69.3,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BEL_1_pro-league,Waasland-Beveren,Cercle Brugge KSV,22:45,Korner,korner ALT_11.5,61.4,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BEL_1_pro-league,Waasland-Beveren,Cercle Brugge KSV,22:45,Sut,sut ALT_29.5,60.5,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BEL_1_pro-league,Waasland-Beveren,Cercle Brugge KSV,22:45,Kart,kart UST_2.5,72.8,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BEL_1_pro-league,Zulte-Waregem,Standard Liege,22:45,Mac Sonucu,MS1,39.3,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BEL_1_pro-league,Zulte-Waregem,Standard Liege,22:45,Alt/Ust,UST_1.5,83.7,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BEL_1_pro-league,Zulte-Waregem,Standard Liege,22:45,Skor,skor 1-1,11.3,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BEL_1_pro-league,Zulte-Waregem,Standard Liege,22:45,IY,IY_UST_0.5,73.0,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BEL_1_pro-league,Zulte-Waregem,Standard Liege,22:45,Korner,korner ALT_11.5,65.5,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BEL_1_pro-league,Zulte-Waregem,Standard Liege,22:45,Sut,sut ALT_29.5,58.6,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,BEL_1_pro-league,Zulte-Waregem,Standard Liege,22:45,Kart,kart UST_2.5,73.0,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,Angers SCO,RC Strasbourg Alsace,22:45,Mac Sonucu,MS2,45.4,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,Angers SCO,RC Strasbourg Alsace,22:45,Alt/Ust,UST_1.5,82.8,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,Angers SCO,RC Strasbourg Alsace,22:45,Skor,skor 1-1,11.4,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,Angers SCO,RC Strasbourg Alsace,22:45,IY,IY_UST_0.5,72.6,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,Angers SCO,RC Strasbourg Alsace,22:45,Korner,korner ALT_10.5,68.7,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,Angers SCO,RC Strasbourg Alsace,22:45,Sut,sut ALT_28.5,59.1,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,Angers SCO,RC Strasbourg Alsace,22:45,Kart,kart ALT_4.5,71.9,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,Havre Athletic Club,Le Mans FC,22:45,Mac Sonucu,MS2,47.4,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,Havre Athletic Club,Le Mans FC,22:45,Alt/Ust,UST_1.5,79.8,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,Havre Athletic Club,Le Mans FC,22:45,Skor,skor 1-1,12.1,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,Havre Athletic Club,Le Mans FC,22:45,IY,IY_UST_0.5,69.7,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,Havre Athletic Club,Le Mans FC,22:45,Korner,korner ALT_10.5,69.5,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,Havre Athletic Club,Le Mans FC,22:45,Sut,sut ALT_28.5,60.8,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,Havre Athletic Club,Le Mans FC,22:45,Kart,kart UST_2.5,73.4,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,OGC Nice,RC Lens,22:45,Mac Sonucu,MS1,43.7,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,OGC Nice,RC Lens,22:45,Alt/Ust,UST_1.5,82.1,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,OGC Nice,RC Lens,22:45,Skor,skor 1-1,11.7,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,OGC Nice,RC Lens,22:45,IY,IY_UST_0.5,74.6,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,OGC Nice,RC Lens,22:45,Korner,korner ALT_10.5,66.3,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,OGC Nice,RC Lens,22:45,Sut,sut ALT_27.5,57.6,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,OGC Nice,RC Lens,22:45,Kart,kart ALT_4.5,72.0,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,Stade Brestois 29,ESTAC Troyes,22:45,Mac Sonucu,MS1,60.1,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,Stade Brestois 29,ESTAC Troyes,22:45,Alt/Ust,UST_1.5,79.1,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,Stade Brestois 29,ESTAC Troyes,22:45,Skor,skor 1-1,11.0,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,Stade Brestois 29,ESTAC Troyes,22:45,IY,IY_UST_0.5,73.2,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,Stade Brestois 29,ESTAC Troyes,22:45,Korner,korner ALT_10.5,69.6,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,Stade Brestois 29,ESTAC Troyes,22:45,Sut,sut UST_25.5,56.9,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,FRA_1_ligue-1,Stade Brestois 29,ESTAC Troyes,22:45,Kart,kart UST_2.5,71.0,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,ITA_1_serie-a,Como,Bologna,22:45,Mac Sonucu,MS1,50.0,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,ITA_1_serie-a,Como,Bologna,22:45,Alt/Ust,UST_1.5,77.9,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,ITA_1_serie-a,Como,Bologna,22:45,Skor,skor 1-1,12.3,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,ITA_1_serie-a,Como,Bologna,22:45,IY,IY_UST_0.5,69.8,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,ITA_1_serie-a,Como,Bologna,22:45,Korner,korner UST_8.5,62.9,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,ITA_1_serie-a,Como,Bologna,22:45,Sut,sut ALT_29.5,60.0,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,ITA_1_serie-a,Como,Bologna,22:45,Kart,kart ALT_4.5,76.8,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,ESP_1_la-liga,Real Betis,R. Racing Club,23:00,Mac Sonucu,MS1,56.8,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,ESP_1_la-liga,Real Betis,R. Racing Club,23:00,Alt/Ust,UST_1.5,83.9,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,ESP_1_la-liga,Real Betis,R. Racing Club,23:00,Skor,skor 1-1,10.4,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,ESP_1_la-liga,Real Betis,R. Racing Club,23:00,IY,IY_UST_0.5,74.7,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,ESP_1_la-liga,Real Betis,R. Racing Club,23:00,Korner,korner ALT_11.5,61.9,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,ESP_1_la-liga,Real Betis,R. Racing Club,23:00,Sut,sut ALT_29.5,59.8,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,ESP_1_la-liga,Real Betis,R. Racing Club,23:00,Kart,kart UST_3.5,72.2,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,ESP_2_segunda-division,Las Palmas,RC Celta Fortuna,23:00,Mac Sonucu,MS1,52.3,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,ESP_2_segunda-division,Las Palmas,RC Celta Fortuna,23:00,Alt/Ust,UST_1.5,77.0,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,ESP_2_segunda-division,Las Palmas,RC Celta Fortuna,23:00,Skor,skor 1-1,12.2,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,ESP_2_segunda-division,Las Palmas,RC Celta Fortuna,23:00,IY,IY_UST_0.5,70.2,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,ESP_3_primera-federacion-group-2,Real Madrid B,Zaragoza,23:00,Mac Sonucu,MS2,43.0,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,ESP_3_primera-federacion-group-2,Real Madrid B,Zaragoza,23:00,Skor,skor 1-1,12.9,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,MAR_1_botola-pro,COD Meknes,Raja Casablanca,23:00,Mac Sonucu,MS1,38.9,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,MAR_1_botola-pro,COD Meknes,Raja Casablanca,23:00,Skor,skor 1-1,14.5,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,NED_1_eredivisie,PEC Zwolle,Excelsior Rotterdam,23:00,Mac Sonucu,MS2,50.3,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,NED_1_eredivisie,PEC Zwolle,Excelsior Rotterdam,23:00,Alt/Ust,UST_1.5,88.1,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,NED_1_eredivisie,PEC Zwolle,Excelsior Rotterdam,23:00,Skor,skor 1-1,9.3,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,NED_1_eredivisie,PEC Zwolle,Excelsior Rotterdam,23:00,IY,IY_UST_0.5,79.3,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,NED_1_eredivisie,PEC Zwolle,Excelsior Rotterdam,23:00,Korner,korner ALT_11.5,65.4,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,NED_1_eredivisie,PEC Zwolle,Excelsior Rotterdam,23:00,Sut,sut ALT_30.5,61.4,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,NED_1_eredivisie,PEC Zwolle,Excelsior Rotterdam,23:00,Kart,kart ALT_4.5,78.7,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,POR_1_primeira-liga,Gil Vicente FC,Sporting CP,23:30,Mac Sonucu,MS2,39.5,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,POR_1_primeira-liga,Gil Vicente FC,Sporting CP,23:30,Alt/Ust,UST_1.5,74.0,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,POR_1_primeira-liga,Gil Vicente FC,Sporting CP,23:30,Skor,skor 1-1,13.6,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,POR_1_primeira-liga,Gil Vicente FC,Sporting CP,23:30,IY,IY_UST_0.5,65.4,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,POR_1_primeira-liga,Gil Vicente FC,Sporting CP,23:30,Korner,korner ALT_9.5,63.6,C,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,POR_1_primeira-liga,Gil Vicente FC,Sporting CP,23:30,Sut,sut ALT_26.5,61.3,B,bekliyor
+2026-12-12,2026-12-12T21:55+03:00,POR_1_primeira-liga,Gil Vicente FC,Sporting CP,23:30,Kart,kart ALT_5.5,69.9,C,bekliyor

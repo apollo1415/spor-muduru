@@ -1,63 +1,63 @@
 {
  "yontem": "yuruyen pencere, yalniz onceki gunler; taban = ligin o ana kadarki sikligi",
  "K": 30.0,
- "uretim": "2026-12-12T21:55+03:00",
+ "uretim": "2026-12-13T21:27+03:00",
  "pazarlar": {
   "IY_UST_0.5": {
-   "n": 1682,
-   "brier_model": 0.1955,
-   "brier_taban": 0.1957,
-   "beceri": 0.001,
-   "gozlenen": 0.7378,
-   "ort_tahmin": 0.7125
+   "n": 1700,
+   "brier_model": 0.1947,
+   "brier_taban": 0.195,
+   "beceri": 0.0014,
+   "gozlenen": 0.7394,
+   "ort_tahmin": 0.7127
   },
   "IY_UST_1.5": {
-   "n": 1682,
-   "brier_model": 0.2314,
-   "brier_taban": 0.2329,
-   "beceri": 0.0068,
-   "gozlenen": 0.3656,
-   "ort_tahmin": 0.3776
+   "n": 1700,
+   "brier_model": 0.2315,
+   "brier_taban": 0.2331,
+   "beceri": 0.007,
+   "gozlenen": 0.3671,
+   "ort_tahmin": 0.3779
   },
   "KG_VAR": {
-   "n": 9032,
-   "brier_model": 0.2447,
-   "brier_taban": 0.2454,
-   "beceri": 0.0027,
-   "gozlenen": 0.5435,
-   "ort_tahmin": 0.5413
+   "n": 9927,
+   "brier_model": 0.245,
+   "brier_taban": 0.2457,
+   "beceri": 0.003,
+   "gozlenen": 0.5406,
+   "ort_tahmin": 0.5397
   },
   "MS1": {
-   "n": 9032,
-   "brier_model": 0.2347,
-   "brier_taban": 0.2494,
-   "beceri": 0.0589,
-   "gozlenen": 0.4459,
-   "ort_tahmin": 0.4414
+   "n": 9927,
+   "brier_model": 0.2343,
+   "brier_taban": 0.2493,
+   "beceri": 0.06,
+   "gozlenen": 0.4456,
+   "ort_tahmin": 0.4411
   },
   "MS2": {
-   "n": 9032,
-   "brier_model": 0.1985,
-   "brier_taban": 0.2097,
-   "beceri": 0.0535,
-   "gozlenen": 0.2955,
+   "n": 9927,
+   "brier_model": 0.1976,
+   "brier_taban": 0.2096,
+   "beceri": 0.0575,
+   "gozlenen": 0.2951,
    "ort_tahmin": 0.2953
   },
   "MSX": {
-   "n": 9032,
-   "brier_model": 0.1906,
-   "brier_taban": 0.1927,
-   "beceri": 0.0108,
-   "gozlenen": 0.2586,
-   "ort_tahmin": 0.2633
+   "n": 9927,
+   "brier_model": 0.191,
+   "brier_taban": 0.1932,
+   "beceri": 0.0112,
+   "gozlenen": 0.2594,
+   "ort_tahmin": 0.2636
   },
   "UST_2.5": {
-   "n": 9032,
+   "n": 9927,
    "brier_model": 0.2416,
-   "brier_taban": 0.243,
-   "beceri": 0.0056,
-   "gozlenen": 0.5256,
-   "ort_tahmin": 0.5169
+   "brier_taban": 0.2432,
+   "beceri": 0.0064,
+   "gozlenen": 0.521,
+   "ort_tahmin": 0.515
   },
   "isabet_UST_7.5": {
    "n": 1576,

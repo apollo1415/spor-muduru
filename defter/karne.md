@@ -1,6 +1,6 @@
 # Ileriye donuk karne
 
-Guncelleme: 2026-12-13T21:26+03:00. Yalniz mac ONCESI kaydedilmis ve sonuclanmis tahminler.
+Guncelleme: 2026-12-14T23:00+03:00. Yalniz mac ONCESI kaydedilmis ve sonuclanmis tahminler.
 
 | uzman | n | tuttu | isabet % | ort. verilen olasilik % | Brier |
 |---|---|---|---|---|---|
@@ -25,4 +25,4 @@ Guncelleme: 2026-12-13T21:26+03:00. Yalniz mac ONCESI kaydedilmis ve sonuclanmis
 | Sut / guven C | 25 | 16 | 64.0 | 58.8 | 0.232 |
 | TOPLAM | 4396 | 1991 | 45.3 | 45.9 | 0.178 |
 
-Bekleyen tahmin: 109. Toplam kayit: 6447.
+Bekleyen tahmin: 118. Toplam kayit: 6456.

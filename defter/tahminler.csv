@@ -9101,14 +9101,14 @@
 2026-12-23,2026-12-23T13:54+03:00,MAR_1_botola-pro,FAR Rabat,Amal Tiznit,23:00,Skor,skor 1-1,14.3,C,tutmadi
 2026-12-23,2026-12-23T13:54+03:00,POR_2_liga-portugal-2,Tondela,Benfica B,23:15,Mac Sonucu,MS1,38.9,B,tutmadi
 2026-12-23,2026-12-23T13:54+03:00,POR_2_liga-portugal-2,Tondela,Benfica B,23:15,Skor,skor 1-1,13.8,C,tutmadi
-2026-12-24,2026-12-24T13:55+03:00,THA_1_thai-league-1,Pattani,Chonburi,14:00,Mac Sonucu,MS2,49.2,B,bekliyor
-2026-12-24,2026-12-24T13:55+03:00,THA_1_thai-league-1,Pattani,Chonburi,14:00,Alt/Ust,UST_1.5,80.1,C,bekliyor
-2026-12-24,2026-12-24T13:55+03:00,THA_1_thai-league-1,Pattani,Chonburi,14:00,Skor,skor 1-1,11.9,C,bekliyor
-2026-12-24,2026-12-24T13:55+03:00,THA_1_thai-league-1,Pattani,Chonburi,14:00,IY,IY_UST_0.5,72.5,C,bekliyor
-2026-12-24,2026-12-24T13:55+03:00,JOR_1_premier-league,Al Jazeera Amman,Al Arabi Irbid,15:00,Mac Sonucu,MS2,35.5,B,bekliyor
-2026-12-24,2026-12-24T13:55+03:00,JOR_1_premier-league,Al Jazeera Amman,Al Arabi Irbid,15:00,Skor,skor 1-1,14.3,C,bekliyor
-2026-12-24,2026-12-24T13:55+03:00,THA_1_thai-league-1,Lamphun Warrior,Ratchaburi,15:00,Mac Sonucu,MS2,42.6,B,bekliyor
-2026-12-24,2026-12-24T13:55+03:00,THA_1_thai-league-1,Lamphun Warrior,Ratchaburi,15:00,Skor,skor 1-1,11.8,C,bekliyor
+2026-12-24,2026-12-24T13:55+03:00,THA_1_thai-league-1,Pattani,Chonburi,14:00,Mac Sonucu,MS2,49.2,B,tutmadi
+2026-12-24,2026-12-24T13:55+03:00,THA_1_thai-league-1,Pattani,Chonburi,14:00,Alt/Ust,UST_1.5,80.1,C,tuttu
+2026-12-24,2026-12-24T13:55+03:00,THA_1_thai-league-1,Pattani,Chonburi,14:00,Skor,skor 1-1,11.9,C,tuttu
+2026-12-24,2026-12-24T13:55+03:00,THA_1_thai-league-1,Pattani,Chonburi,14:00,IY,IY_UST_0.5,72.5,C,veri_yok
+2026-12-24,2026-12-24T13:55+03:00,JOR_1_premier-league,Al Jazeera Amman,Al Arabi Irbid,15:00,Mac Sonucu,MS2,35.5,B,tuttu
+2026-12-24,2026-12-24T13:55+03:00,JOR_1_premier-league,Al Jazeera Amman,Al Arabi Irbid,15:00,Skor,skor 1-1,14.3,C,tutmadi
+2026-12-24,2026-12-24T13:55+03:00,THA_1_thai-league-1,Lamphun Warrior,Ratchaburi,15:00,Mac Sonucu,MS2,42.6,B,tuttu
+2026-12-24,2026-12-24T13:55+03:00,THA_1_thai-league-1,Lamphun Warrior,Ratchaburi,15:00,Skor,skor 1-1,11.8,C,tutmadi
 2026-12-24,2026-12-24T13:55+03:00,UAE_1_uae-league,Al Nasr,Khorfakkan,15:50,Mac Sonucu,MS1,50.9,B,bekliyor
 2026-12-24,2026-12-24T13:55+03:00,UAE_1_uae-league,Al Nasr,Khorfakkan,15:50,Skor,skor 1-1,10.9,C,bekliyor
 2026-12-24,2026-12-24T13:55+03:00,IRQ_1_stars-league,Al Kahraba,Al Mosul,16:00,Mac Sonucu,MS1,34.6,B,bekliyor
@@ -9151,3 +9151,27 @@
 2026-12-24,2026-12-24T13:55+03:00,JAM_1_premier-league,Racing United,Mount Pleasant,23:00,IY,IY_UST_0.5,73.1,C,bekliyor
 2026-12-24,2026-12-24T13:55+03:00,JAM_1_premier-league,Tru-Juice,Montego Bay,23:00,Mac Sonucu,MS1,40.7,B,bekliyor
 2026-12-24,2026-12-24T13:55+03:00,JAM_1_premier-league,Tru-Juice,Montego Bay,23:00,Skor,skor 1-1,12.5,C,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,IRQ_1_stars-league,Ghaz Al Shamal,Al Naft,15:30,Mac Sonucu,MS1,37.9,B,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,IRQ_1_stars-league,Ghaz Al Shamal,Al Naft,15:30,Skor,skor 1-1,14.5,C,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,UAE_1_uae-league,Al Jazira,Al Dhafra,15:50,Mac Sonucu,MS1,59.4,B,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,UAE_1_uae-league,Al Jazira,Al Dhafra,15:50,Skor,skor 1-1,10.4,C,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,TAN_1_ligi-kuu-bara,Singida Black Stars,TRA United,16:00,Mac Sonucu,MS2,38.6,B,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,TAN_1_ligi-kuu-bara,Singida Black Stars,TRA United,16:00,Skor,skor 1-1,13.6,C,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,IRQ_1_stars-league,Al Zawraa,Al Karma,16:30,Mac Sonucu,MS1,38.5,B,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,IRQ_1_stars-league,Al Zawraa,Al Karma,16:30,Skor,skor 1-1,14.2,C,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,JOR_1_premier-league,Al Ramtha,Al Wehdat,17:00,Mac Sonucu,MS2,39.6,B,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,JOR_1_premier-league,Al Ramtha,Al Wehdat,17:00,Skor,skor 1-1,14.4,C,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,BHR_1_premier-league,Al Ittifaq,Aali Club,18:00,Mac Sonucu,MS1,52.5,B,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,BHR_1_premier-league,Al Ittifaq,Aali Club,18:00,Skor,skor 1-1,12.3,C,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,BHR_1_premier-league,Manama Club,Al Najma,18:00,Mac Sonucu,MS2,50.5,B,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,BHR_1_premier-league,Manama Club,Al Najma,18:00,Skor,skor 1-1,12.2,C,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,GHA_1_premier-league,Port City,Swedru All Blacks,18:00,Mac Sonucu,MS1,51.7,B,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,GHA_1_premier-league,Port City,Swedru All Blacks,18:00,Skor,skor 1-0,19.3,C,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,IRQ_1_stars-league,Al Minaa,Al Golan,18:00,Mac Sonucu,MS2,37.0,B,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,IRQ_1_stars-league,Al Minaa,Al Golan,18:00,Skor,skor 1-1,14.1,C,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,UAE_1_uae-league,Shabab Al Ahli Dubai,Al Wahda,18:35,Mac Sonucu,MS1,49.2,B,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,UAE_1_uae-league,Shabab Al Ahli Dubai,Al Wahda,18:35,Skor,skor 1-1,11.7,C,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,ALG_1_ligue-1,USM Alger,MC Alger,20:00,Mac Sonucu,MS1,45.7,B,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,ALG_1_ligue-1,USM Alger,MC Alger,20:00,Skor,skor 1-0,17.1,C,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,MAR_1_botola-pro,Kawkab Marrakech,FUS Rabat,23:00,Mac Sonucu,MS1,39.5,B,bekliyor
+2026-12-25,2026-12-25T14:04+03:00,MAR_1_botola-pro,Kawkab Marrakech,FUS Rabat,23:00,Skor,skor 1-1,14.4,C,bekliyor

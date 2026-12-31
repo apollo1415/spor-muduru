@@ -8323,10 +8323,10 @@
 2026-12-20,2026-12-20T12:44+03:00,RSA_1_premiership,Richards Bay FC,Siwelele,16:30,Alt/Ust,ALT_3.5,78.8,C,tuttu
 2026-12-20,2026-12-20T12:44+03:00,RSA_1_premiership,Richards Bay FC,Siwelele,16:30,Skor,skor 1-1,14.2,C,tutmadi
 2026-12-20,2026-12-20T12:44+03:00,RSA_1_premiership,Richards Bay FC,Siwelele,16:30,IY,IY_UST_0.5,64.6,C,veri_yok
-2026-12-20,2026-12-20T12:44+03:00,RSA_1_premiership,Stellenbosch,Mamelodi Sundowns,16:30,Mac Sonucu,MS2,49.9,B,bekliyor
-2026-12-20,2026-12-20T12:44+03:00,RSA_1_premiership,Stellenbosch,Mamelodi Sundowns,16:30,Alt/Ust,ALT_3.5,79.5,C,bekliyor
-2026-12-20,2026-12-20T12:44+03:00,RSA_1_premiership,Stellenbosch,Mamelodi Sundowns,16:30,Skor,skor 1-1,13.4,C,bekliyor
-2026-12-20,2026-12-20T12:44+03:00,RSA_1_premiership,Stellenbosch,Mamelodi Sundowns,16:30,IY,IY_UST_0.5,64.1,C,bekliyor
+2026-12-20,2026-12-20T12:44+03:00,RSA_1_premiership,Stellenbosch,Mamelodi Sundowns,16:30,Mac Sonucu,MS2,49.9,B,sonuc_bulunamadi
+2026-12-20,2026-12-20T12:44+03:00,RSA_1_premiership,Stellenbosch,Mamelodi Sundowns,16:30,Alt/Ust,ALT_3.5,79.5,C,sonuc_bulunamadi
+2026-12-20,2026-12-20T12:44+03:00,RSA_1_premiership,Stellenbosch,Mamelodi Sundowns,16:30,Skor,skor 1-1,13.4,C,sonuc_bulunamadi
+2026-12-20,2026-12-20T12:44+03:00,RSA_1_premiership,Stellenbosch,Mamelodi Sundowns,16:30,IY,IY_UST_0.5,64.1,C,sonuc_bulunamadi
 2026-12-20,2026-12-20T12:44+03:00,RSA_1_premiership,TS Galaxy FC,Milford FC,16:30,Mac Sonucu,MS1,34.7,B,tutmadi
 2026-12-20,2026-12-20T12:44+03:00,RSA_1_premiership,TS Galaxy FC,Milford FC,16:30,Skor,skor 0-0,15.1,C,tutmadi
 2026-12-20,2026-12-20T12:44+03:00,CRO_1_hnl,Din. Zagreb,Hajduk Split,17:00,Mac Sonucu,MS1,56.0,B,tuttu
@@ -10846,3 +10846,60 @@
 2026-12-30,2026-12-30T14:15+03:00,POR_1_primeira-liga,Estoril Praia,FC Alverca,23:15,Kart,kart ALT_5.5,71.3,B,bekliyor
 2026-12-30,2026-12-30T14:15+03:00,POR_2_liga-portugal-2,Lusitania FC,Leiria,23:15,Mac Sonucu,MS1,48.4,B,bekliyor
 2026-12-30,2026-12-30T14:15+03:00,POR_2_liga-portugal-2,Lusitania FC,Leiria,23:15,Skor,skor 1-1,13.0,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,JOR_1_premier-league,Doqarah,Al Ramtha,15:00,Mac Sonucu,MS2,46.3,B,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,JOR_1_premier-league,Doqarah,Al Ramtha,15:00,Alt/Ust,ALT_3.5,78.1,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,JOR_1_premier-league,Doqarah,Al Ramtha,15:00,Skor,skor 1-1,13.6,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,JOR_1_premier-league,Doqarah,Al Ramtha,15:00,IY,IY_UST_0.5,65.1,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,WAL_1_cymru-premier,Airbus,Connahs Q.,15:30,Mac Sonucu,MS2,38.8,B,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,WAL_1_cymru-premier,Airbus,Connahs Q.,15:30,Alt/Ust,UST_1.5,84.7,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,WAL_1_cymru-premier,Airbus,Connahs Q.,15:30,Skor,skor 1-1,10.9,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,WAL_1_cymru-premier,Airbus,Connahs Q.,15:30,IY,IY_UST_0.5,76.1,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,WAL_1_cymru-premier,Cardiff Metropolitan,Barry,15:30,Mac Sonucu,MS1,42.3,B,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,WAL_1_cymru-premier,Cardiff Metropolitan,Barry,15:30,Alt/Ust,UST_1.5,86.4,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,WAL_1_cymru-premier,Cardiff Metropolitan,Barry,15:30,Skor,skor 1-1,10.3,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,WAL_1_cymru-premier,Cardiff Metropolitan,Barry,15:30,IY,IY_UST_0.5,77.6,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,WAL_1_cymru-premier,TNS,Holywell,15:30,Mac Sonucu,MS1,87.9,B,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,WAL_1_cymru-premier,TNS,Holywell,15:30,Alt/Ust,UST_1.5,88.5,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,WAL_1_cymru-premier,TNS,Holywell,15:30,Skor,skor 3-0,13.5,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,WAL_1_cymru-premier,TNS,Holywell,15:30,IY,IY_UST_0.5,80.4,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,TAN_1_ligi-kuu-bara,Coastal Union,Mbeya City,16:00,Mac Sonucu,MS1,43.2,B,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,TAN_1_ligi-kuu-bara,Coastal Union,Mbeya City,16:00,Alt/Ust,ALT_3.5,80.3,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,TAN_1_ligi-kuu-bara,Coastal Union,Mbeya City,16:00,Skor,skor 1-1,14.1,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,TAN_1_ligi-kuu-bara,Coastal Union,Mbeya City,16:00,IY,IY_UST_0.5,63.4,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,SAU_1_pro-league,Al Ettifaq,Al Fayha,16:10,Mac Sonucu,MS1,39.5,B,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,SAU_1_pro-league,Al Ettifaq,Al Fayha,16:10,Alt/Ust,UST_1.5,80.8,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,SAU_1_pro-league,Al Ettifaq,Al Fayha,16:10,Skor,skor 1-1,12.1,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,SAU_1_pro-league,Al Ettifaq,Al Fayha,16:10,IY,IY_UST_0.5,73.0,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,SAU_1_pro-league,Al Ettifaq,Al Fayha,16:10,Korner,korner ALT_10.5,64.5,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,SAU_1_pro-league,Al Ettifaq,Al Fayha,16:10,Sut,sut ALT_25.5,57.3,B,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,SAU_1_pro-league,Al Ettifaq,Al Fayha,16:10,Kart,kart ALT_4.5,72.4,B,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,TAN_1_ligi-kuu-bara,Polisi Tanzania,Simba,16:15,Mac Sonucu,MS2,42.7,B,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,TAN_1_ligi-kuu-bara,Polisi Tanzania,Simba,16:15,Alt/Ust,ALT_3.5,78.1,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,TAN_1_ligi-kuu-bara,Polisi Tanzania,Simba,16:15,Skor,skor 1-1,13.9,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,TAN_1_ligi-kuu-bara,Polisi Tanzania,Simba,16:15,IY,IY_UST_0.5,65.1,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,IRQ_1_stars-league,Al Gharraf,Al Karma,16:30,Mac Sonucu,MS2,37.1,B,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,IRQ_1_stars-league,Al Gharraf,Al Karma,16:30,Skor,skor 1-1,14.5,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,WAL_1_cymru-premier,Ammanford,Trefelin,17:30,Mac Sonucu,MS1,37.6,B,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,WAL_1_cymru-premier,Ammanford,Trefelin,17:30,Alt/Ust,UST_1.5,83.9,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,WAL_1_cymru-premier,Ammanford,Trefelin,17:30,Skor,skor 1-1,11.2,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,WAL_1_cymru-premier,Ammanford,Trefelin,17:30,IY,IY_UST_0.5,75.5,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,SAU_1_pro-league,Al Kholood,Al Hazem,18:10,Mac Sonucu,MS1,38.1,B,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,SAU_1_pro-league,Al Kholood,Al Hazem,18:10,Alt/Ust,UST_1.5,84.6,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,SAU_1_pro-league,Al Kholood,Al Hazem,18:10,Skor,skor 1-1,11.0,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,SAU_1_pro-league,Al Kholood,Al Hazem,18:10,IY,IY_UST_0.5,76.1,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,SAU_1_pro-league,Al Kholood,Al Hazem,18:10,Korner,korner ALT_10.5,63.2,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,SAU_1_pro-league,Al Kholood,Al Hazem,18:10,Sut,sut ALT_25.5,59.6,B,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,SAU_1_pro-league,Al Kholood,Al Hazem,18:10,Kart,kart UST_2.5,73.0,B,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,IRQ_1_stars-league,Naft Missan,Karbala,19:00,Mac Sonucu,MS1,46.2,B,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,IRQ_1_stars-league,Naft Missan,Karbala,19:00,Skor,skor 1-0,14.4,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,TAN_1_ligi-kuu-bara,JKT Tanzania,Mashujaa,19:00,Mac Sonucu,MS1,60.4,B,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,TAN_1_ligi-kuu-bara,JKT Tanzania,Mashujaa,19:00,Alt/Ust,ALT_3.5,74.4,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,TAN_1_ligi-kuu-bara,JKT Tanzania,Mashujaa,19:00,Skor,skor 1-0,12.9,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,TAN_1_ligi-kuu-bara,JKT Tanzania,Mashujaa,19:00,IY,IY_UST_0.5,67.8,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,SAU_1_pro-league,Al Ittihad,Al Taawoun,20:00,Mac Sonucu,MS1,60.8,B,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,SAU_1_pro-league,Al Ittihad,Al Taawoun,20:00,Alt/Ust,UST_1.5,81.0,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,SAU_1_pro-league,Al Ittihad,Al Taawoun,20:00,Skor,skor 1-1,10.6,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,SAU_1_pro-league,Al Ittihad,Al Taawoun,20:00,IY,IY_UST_0.5,73.3,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,SAU_1_pro-league,Al Ittihad,Al Taawoun,20:00,Korner,korner ALT_10.5,64.5,C,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,SAU_1_pro-league,Al Ittihad,Al Taawoun,20:00,Sut,sut ALT_25.5,60.5,B,bekliyor
+2026-12-31,2026-12-31T14:34+03:00,SAU_1_pro-league,Al Ittihad,Al Taawoun,20:00,Kart,kart UST_2.5,73.7,B,bekliyor

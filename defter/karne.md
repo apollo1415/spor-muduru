@@ -1,29 +1,29 @@
 # Ileriye donuk karne
 
-Guncelleme: 2026-12-31T14:34+03:00. Yalniz mac ONCESI kaydedilmis ve sonuclanmis tahminler.
+Guncelleme: 2027-01-01T14:50+03:00. Yalniz mac ONCESI kaydedilmis ve sonuclanmis tahminler.
 
 | uzman | n | tuttu | isabet % | ort. verilen olasilik % | Brier |
 |---|---|---|---|---|---|
-| Alt/Ust | 1423 | 1129 | 79.3 | 80.7 | 0.164 |
-| Alt/Ust / guven C | 1423 | 1129 | 79.3 | 80.7 | 0.164 |
-| IY | 134 | 99 | 73.9 | 72.2 | 0.198 |
-| IY / guven C | 134 | 99 | 73.9 | 72.2 | 0.198 |
+| Alt/Ust | 1503 | 1191 | 79.2 | 80.6 | 0.165 |
+| Alt/Ust / guven C | 1503 | 1191 | 79.2 | 80.6 | 0.165 |
+| IY | 192 | 142 | 74.0 | 71.6 | 0.196 |
+| IY / guven C | 192 | 142 | 74.0 | 71.6 | 0.196 |
 | IY/MS Korner | 261 | 183 | 70.1 | 70.2 | 0.209 |
 | IY/MS Korner / guven B | 146 | 102 | 69.9 | 69.5 | 0.206 |
 | IY/MS Korner / guven C | 115 | 81 | 70.4 | 71.0 | 0.212 |
-| Kart | 215 | 150 | 69.8 | 73.0 | 0.208 |
-| Kart / guven B | 159 | 115 | 72.3 | 73.1 | 0.196 |
+| Kart | 276 | 192 | 69.6 | 73.1 | 0.211 |
+| Kart / guven B | 220 | 157 | 71.4 | 73.2 | 0.204 |
 | Kart / guven C | 56 | 35 | 62.5 | 72.8 | 0.239 |
-| Korner | 345 | 226 | 65.5 | 64.3 | 0.227 |
-| Korner / guven C | 345 | 226 | 65.5 | 64.3 | 0.227 |
-| Mac Sonucu | 2451 | 1238 | 50.5 | 48.8 | 0.242 |
-| Mac Sonucu / guven B | 2433 | 1230 | 50.6 | 48.8 | 0.242 |
+| Korner | 406 | 263 | 64.8 | 64.3 | 0.230 |
+| Korner / guven C | 406 | 263 | 64.8 | 64.3 | 0.230 |
+| Mac Sonucu | 2553 | 1284 | 50.3 | 48.8 | 0.242 |
+| Mac Sonucu / guven B | 2535 | 1276 | 50.3 | 48.8 | 0.242 |
 | Mac Sonucu / guven C | 18 | 8 | 44.4 | 49.5 | 0.238 |
-| Skor | 2451 | 290 | 11.8 | 11.9 | 0.104 |
-| Skor / guven C | 2451 | 290 | 11.8 | 11.9 | 0.104 |
-| Sut | 240 | 142 | 59.2 | 59.1 | 0.242 |
-| Sut / guven B | 213 | 125 | 58.7 | 59.2 | 0.243 |
+| Skor | 2553 | 301 | 11.8 | 12.0 | 0.103 |
+| Skor / guven C | 2553 | 301 | 11.8 | 12.0 | 0.103 |
+| Sut | 301 | 178 | 59.1 | 59.1 | 0.242 |
+| Sut / guven B | 274 | 161 | 58.8 | 59.1 | 0.242 |
 | Sut / guven C | 27 | 17 | 63.0 | 58.8 | 0.235 |
-| TOPLAM | 7520 | 3457 | 46.0 | 45.7 | 0.179 |
+| TOPLAM | 8045 | 3734 | 46.4 | 46.3 | 0.180 |
 
-Bekleyen tahmin: 595. Toplam kayit: 10904.
+Bekleyen tahmin: 311. Toplam kayit: 11171.
